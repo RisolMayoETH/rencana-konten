@@ -8,7 +8,7 @@
 
 Dul baru punya satu bibit cabai, tapi sudah berjanji ke ibu mertua bahwa sambal berikutnya datang dari kebunnya sendiri. Cobeknya cukup untuk satu keluarga. Kebunnya satu pot. Setiap kali Dul melapor “aman”, ibu mertua membalas dengan satu kalimat yang menjatuhkan harga dirinya.
 
-**Setiap episode tamat sendiri.** Masalahnya muncul, dibereskan dan ditutup dalam satu video. Tidak ada tulisan “Bersambung”, dan penonton baru boleh mulai dari episode mana saja.
+**Setiap episode tamat sendiri.** Masalahnya muncul, dibereskan dan ditutup dalam satu video. Tidak ada tulisan “Bersambung”, dan penonton baru boleh mulai dari episode mana saja. Pengecualiannya hanya PD-01, karena videonya sudah jadi.
 
 **Penonton** · Pemula yang berkebun di rumah, terutama pengguna pot dan polibag. Mereka datang untuk melihat Dul salah langkah dan pulang membawa satu keterampilan yang bisa dicoba di rumah.
 
@@ -26,7 +26,7 @@ Dul baru punya satu bibit cabai, tapi sudah berjanji ke ibu mertua bahwa sambal 
 | 15–23 | **Kejanggalan.** Satu petunjuk membantah keyakinannya. Beri jeda dua detik untuk menebak jika tempo cerita mengizinkan | Sudah minum banyak, tanahnya kok kering? |
 | 23–32 | **Terungkap.** Jelaskan penyebabnya, lalu tutup dengan Dul mengakui kesalahannya | Air kabur lewat celah. “Jadi dari tadi… aku nyiram lantai.” |
 | 32–38 | **Beres.** Langkah yang benar dan hasil yang bisa diperiksa | Siram pelan, tunggu, ulangi. Besoknya tegak. |
-| 38–45 | **Balasan ibu mertua.** Satu punchline yang menutup cerita, biasanya tentang akibat tindakan sok tahu tadi | “Sandalmu kok sampai rumah Ibu?” |
+| 38–45 | **Balasan ibu mertua.** Satu punchline yang menutup cerita, biasanya tentang akibat tindakan sok tahu tadi | Dari PD-03: “Paritnya dibuang. Cabainya juga nggak bisa renang.” |
 
 Kalau satu kalimat terdengar seperti petunjuk di buku, ubah menjadi sesuatu yang dilakukan, dikira atau disesali Dul.
 
@@ -36,7 +36,7 @@ Baca setiap baris dari kiri ke kanan. Balasan ibu mertua menutup cerita itu juga
 
 | Kode dan judul | Taruhan dan langkah sok tahu Dul | Yang sebenarnya terjadi dan cara membereskannya | Penutup | Skor | Status |
 | --- | --- | --- | --- | ---: | --- |
-| [PD-01](PD-01.md) · Cabainya layu, lantainya basah | Dul berjanji membuat sambal dari kebun sendiri. Paginya cabai pingsan. Ia menyiram sampai sandalnya hanyut. | Media yang terlalu kering menyusut, jadi air lolos lewat celah. Dul menyiram pelan, menunggu, lalu mengulang. | “Sandalmu kok sampai rumah Ibu?” | 9,50 | Naskah |
+| [PD-01](PD-01.md) · Cabainya layu, lantainya basah | Dul berjanji membuat sambal dari kebun sendiri. Paginya cabai pingsan. Ia menyiram sampai sandalnya hanyut. | Media yang terlalu kering menyusut, jadi air lolos lewat celah. Dul menyiram pelan, menunggu, lalu mengulang. | “Itu daunnya kok bolong?” | 9,50 | Naskah |
 | [PD-02](PD-02.md) · Daunku hilang tiap malam | Ibu mertua minta foto dan daunnya bolong. “Itu ventilasi, Bu.” Dul menuduh burung dan memasang orang-orangan sawah untuk satu pot. | Lubang bertambah saat malam. Dul ronda dengan senter, menemukan ulat dan memindahkannya. Selama ini ia salah shift. | “Yang jaga di sebelah pot siapa? Rajin, ya.” | 9,35 | Naskah |
 | [PD-03](PD-03.md) · Semut buka warung di pucuk | Dul mengira semut mau maling. Ia mengisi tatakan sampai jadi parit. Semutnya lewat jemuran. | Semut datang untuk cairan manis dari kutu daun. Kumbang koksi dibiarkan bekerja. Cabang lain yang kokoh disemprot air. | “Paritnya dibuang. Cabainya juga nggak bisa renang.” | 9,15 | Naskah |
 | PD-04 · Sudah hujan, kok masih kusiram? | Daun bawah menguning. Menurut Dul, kuning artinya haus. Alarm siram berbunyi, jadi ia menyiram di tengah hujan sambil memakai payung. | Media masih basah dan dasar pot terendam air di tatakan. Dul mengosongkan tatakan, mengecek lubang pembuangan dan berhenti menyiram sampai media perlu air. Pertumbuhan baru dipantau. | “Payungnya buat kamu atau buat cabainya?” | 9,05 | Ide |
