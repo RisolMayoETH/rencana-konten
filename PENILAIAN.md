@@ -33,13 +33,14 @@ Skor di atas menilai idenya. Lembar ini menilai naskahnya. Skor yang tercatat be
 - [ ] Penjelasan muncul karena tokoh membutuhkannya. Kalau dipotong, ceritanya tidak bisa selesai.
 - [ ] Ada satu kalimat pengakuan yang enak dikutip, misalnya “Jadi dari tadi… aku nyiram lantai.”
 - [ ] Kalimat terakhir memberi kejutan. Ajakan berkomentar cukup di komentar sematan.
+- [ ] Ceritanya tamat di video itu juga. Penonton yang belum pernah melihat seri ini tetap paham dari awal sampai akhir.
 - [ ] Tindakan yang keliru jelas gagal, sehingga tidak terlihat sebagai saran.
 
 Untuk Sidang Receh, ganti butir kedua dan keempat dengan dua fakta yang membalik dukungan. Untuk Adab Bareng Piko, tokohnya terburu-buru tanpa dipermalukan.
 
 ## Seri aktif
 
-Ada 15 ide Cara Kerja Benda dan 10 ide Petani Dadakan. Keduanya menggunakan bobot yang sama. Untuk Petani Dadakan, periksa juga apakah solusi pertama membuka kendala yang masuk akal dan hasil tindakan kedua terlihat sebelum cerita bersambung. Skor merupakan perkiraan editorial sebelum tayang.
+Ada 15 ide Cara Kerja Benda dan 10 ide Petani Dadakan. Keduanya menggunakan bobot yang sama. Untuk Petani Dadakan, periksa juga apakah solusi pertama membuka kendala yang masuk akal dan hasil tindakan kedua terlihat sebelum cerita ditutup. Skor merupakan perkiraan editorial sebelum tayang.
 
 ## Hasil tinjauan awal
 
@@ -85,13 +86,13 @@ Dari 30 ide awal Cara Kerja Benda dan Cerita Kebun sebelum pergantian seri, **28
 | PD-01 | 10 | 9 | 10 | 9 | 9 | **9,50** | Air keluar seketika. Penampang pot menjelaskan kenapa bagian tengah masih kering. |
 | PD-02 | 9 | 9 | 10 | 10 | 9 | **9,35** | Bandingkan dua foto daun yang sama. Penonton bisa mencari pelaku sebelum lampu menyorotnya. |
 | PD-03 | 9 | 10 | 9 | 9 | 8 | **9,15** | Ikuti jalur semut sampai ke tetes manis, lalu ungkap siapa yang menghasilkannya. |
-| PD-04 | 9 | 8 | 10 | 9 | 10 | **9,05** | Alarm siram berbunyi saat hujan. Dul menyiram sambil berpayung, lalu menemukan parit buatannya sendiri. |
+| PD-04 | 9 | 8 | 10 | 9 | 10 | **9,05** | Alarm siram berbunyi saat hujan. Dul menyiram sambil berpayung, lalu menemukan dasar potnya terendam. |
 | PD-05 | 8 | 9 | 9 | 9 | 9 | **8,70** | Bayangan sarung bergerak melintasi pot. Rekaman selang waktu membebaskan tetangga dari tuduhan. |
 | PD-06 | 9 | 9 | 10 | 9 | 9 | **9,20** | Dua bungkus berbeda ternyata sama-sama memasok nitrogen. Label menjadi bagian dari lelucon. |
 | PD-07 | 9 | 9 | 9 | 9 | 8 | **8,90** | Ujung akar memancing tebakan. Gumpalan akar yang melingkar memberi bukti kedua. |
 | PD-08 | 9 | 9 | 10 | 9 | 8 | **9,10** | Dul menyelotip bunga yang gugur, padahal bakal buahnya masih ada. Bidikan dekat membedakan bakal buah yang bertahan dari bunga yang lepas seluruhnya. |
 | PD-09 | 9 | 9 | 9 | 9 | 8 | **8,90** | Letak bercak mengarahkan pemeriksaan. Segelas susu menjadi pengecoh, dan catatan penyiraman mengungkap masalah yang bisa diperbaiki. |
-| PD-10 | 9 | 9 | 9 | 10 | 9 | **9,15** | Janji ke ibu mertua ditepati dengan satu cabai di cobek besar. Pertanyaan soal tomat membuka musim berikutnya. |
+| PD-10 | 9 | 9 | 9 | 10 | 9 | **9,15** | Janji ke ibu mertua ditepati dengan satu cabai di cobek besar. Pertanyaan soal tomat menjadi punchline penutup. |
 
 ## Cerita Kebun
 

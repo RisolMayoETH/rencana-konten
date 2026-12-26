@@ -25,7 +25,7 @@ Adabnya terlihat dari kejadian. Tokoh tidak perlu menyimpulkan pelajarannya untu
 
 ## Daftar episode
 
-Urutan awal bergerak dari barang dan giliran ke perasaan, ruang pribadi, lalu kebiasaan di rumah dan tempat umum. Setiap cerita bisa ditonton sendiri. AP-14 memakai lagi lelucon balok dari AP-02 sebagai bonus untuk penonton setia.
+Urutan awal bergerak dari barang dan giliran ke perasaan, ruang pribadi, lalu kebiasaan di rumah dan tempat umum. Setiap cerita bisa ditonton sendiri.
 
 | Kode | Keinginan dan cara cepat yang keliru | Ajak anak ikut | Contoh yang terlihat atau terdengar | Kejutan penutup | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ Urutan awal bergerak dari barang dan giliran ke perasaan, ruang pribadi, lalu ke
 | AP-11 | Lala kehausan dan berseru “Air! Air!” Piko menggambar laut. “Bukan!” Piko menggambar hujan. | “Coba minta air dengan lebih jelas.” | **Meminta tolong.** “Piko, tolong ambilkan botol minumku yang biru, ya.” | Botol birunya sejak tadi dipakai Piko untuk menahan kertas gambar lautnya. | Ide |
 | AP-12 | Tahu terakhir ada di ujung meja. Piko merayap, tangannya memanjang melewati piring orang, dan lengannya hampir tercelup kuah. | “Bagaimana caranya supaya lengan Piko tetap kering?” | **Adab di meja makan.** Piko menarik tangannya. “La, boleh tolong geser piring tahunya ke sini?” | Piringnya sampai. Tahunya tinggal satu, dan mata Lala juga tertuju ke sana. Piko membelahnya jadi dua. | Ide |
 | AP-13 | Seekor naga mengaum di perpustakaan. Buku-buku bergetar. Naganya bertelinga satu terlipat. | “Coba buat suara naga paling pelan.” | **Menjaga ketenangan.** Lala melihat teman di sebelahnya kehilangan baris bacaan. Ia dan Piko memeragakan naga tanpa suara. | Satu per satu anak lain ikut jadi naga tanpa suara. Yang bersin paling keras malah Piko. | Ide |
-| AP-14 | Lala mau membuat mobil balap. Ia membuka kotak balok dan isinya cuma satu roda. Jejak balok mengarah ke Piko, yang merasa semuanya sudah rapi. | “Cari balok terakhir. Di mana tempatnya?” | **Merapikan barang bersama.** Piko mengembalikan balok ke kotak bergambar balok, dan Lala membantu mencocokkan bentuknya. | Kurang satu lagi. Piko sudah belajar dari menara Lala, jadi ia langsung meraba durinya sendiri. | Ide |
+| AP-14 | Lala mau membuat mobil balap. Ia membuka kotak balok dan isinya cuma satu roda. Jejak balok mengarah ke Piko, yang merasa semuanya sudah rapi. | “Cari balok terakhir. Di mana tempatnya?” | **Merapikan barang bersama.** Piko mengembalikan balok ke kotak bergambar balok, dan Lala membantu mencocokkan bentuknya. | Kurang satu lagi. Lala menunjuk kepala Piko. Balok terakhir menancap di durinya sejak awal. | Ide |
 | AP-15 | Buku pinjaman terlipat di tas Piko. Ia mencoba mendudukinya, lalu menaruhnya di bawah bantal. Sudutnya malah punya dua lipatan. | “Apa yang perlu Piko ceritakan saat mengembalikan buku?” | **Jujur saat barang pinjaman rusak.** “La, halamannya terlipat di tasku. Maaf. Boleh aku bantu merapikannya?” | Lala menunjukkan cara menyimpannya, lalu mengaku pernah melipat halaman yang sama. Bukunya kini punya pembatas berbentuk landak. | Ide |
 
 ## Dari cerita ke latihan

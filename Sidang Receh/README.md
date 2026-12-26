@@ -30,7 +30,7 @@ Pak Hakim boleh mengetuk palu. Putusan tetap di tangan penonton. Ceritanya fiksi
 
 Sematkan pilihan dan batas waktu 48 jam sejak tayang. Hitung satu pilihan A, B, atau C yang jelas per akun dari komentar utama. Jika ada lebih dari satu, pakai pilihan jelas yang terakhir sebelum batas waktu. Simpan usulan lain sebagai bahan banding. Jika seri, bacakan dua pembelaan terkuat. Jika belum ada suara, biarkan perkara terbuka.
 
-Buka episode berikutnya dengan rekap singkat dari suara nyata. Tampilkan jumlah pemilih dan satu alasan tanpa nama akun. Sisakan sebagian besar durasi untuk perkara baru.
+Umumkan hasil suara nyata di komentar video yang sama. Tulis jumlah pemilih dan satu alasan tanpa nama akun. Setiap video langsung mulai dari perkaranya sendiri, tanpa rekap perkara lain.
 
 ## Pola sidang
 
