@@ -24,6 +24,19 @@ Contoh CB-01 memperoleh (30 × 10 + 25 × 9 + 20 × 10 + 15 × 9 + 10 × 9) ÷ 1
 - **Di bawah 8,50** — beri status **Revisi**. Ubah bagian yang lemah, lalu nilai ulang. Jika belum ada cara yang meyakinkan untuk memperlihatkan jawabannya, ganti topik dengan tetap memakai kode episode.
 - Saat menambah atau merevisi ide, masukkan lima nilai dan alasan di tabel ini. Salin skor akhirnya ke daftar seri dan perbarui status di sana.
 
+## Uji cerita
+
+Skor di atas menilai idenya. Lembar ini menilai naskahnya. Skor yang tercatat belum dinilai ulang setelah cerita diperbarui.
+
+- [ ] Dalam enam detik pertama, penonton tahu apa yang bisa hilang atau memalukan bagi tokohnya.
+- [ ] Tokoh melakukan sesuatu yang keliru dengan penuh keyakinan, dan akibatnya terlihat di gambar.
+- [ ] Penjelasan muncul karena tokoh membutuhkannya. Kalau dipotong, ceritanya tidak bisa selesai.
+- [ ] Ada satu kalimat pengakuan yang enak dikutip, misalnya “Jadi dari tadi… aku nyiram lantai.”
+- [ ] Kalimat terakhir memberi kejutan. Ajakan berkomentar cukup di komentar sematan.
+- [ ] Tindakan yang keliru jelas gagal, sehingga tidak terlihat sebagai saran.
+
+Untuk Sidang Receh, ganti butir kedua dan keempat dengan dua fakta yang membalik dukungan. Untuk Adab Bareng Piko, tokohnya terburu-buru tanpa dipermalukan.
+
 ## Seri aktif
 
 Ada 15 ide Cara Kerja Benda dan 10 ide Petani Dadakan. Keduanya menggunakan bobot yang sama. Untuk Petani Dadakan, periksa juga apakah solusi pertama membuka kendala yang masuk akal dan hasil tindakan kedua terlihat sebelum cerita bersambung. Skor merupakan perkiraan editorial sebelum tayang.
@@ -47,16 +60,16 @@ Dari 30 ide awal Cara Kerja Benda dan Cerita Kebun sebelum pergantian seri, **28
 
 | Kode | Penasaran | Kejutan | Kedekatan | Interaksi | Visual | Skor | Catatan editorial |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| CB-01 | 10 | 9 | 10 | 9 | 9 | **9,50** | Nasi masih keras setelah bunyi klik memberi penonton alasan untuk menebak ulang fungsi tuas. |
+| CB-01 | 10 | 9 | 10 | 9 | 9 | **9,50** | Nasi masih keras saat tamu hampir tiba memberi alasan untuk menebak ulang fungsi tuas. |
 | CB-02 | 9 | 8 | 10 | 9 | 8 | **8,85** | Dua tekanan yang sama memberi hasil berbeda. Tandai satu gigi agar geraknya terbaca. |
 | CB-03 | 9 | 8 | 10 | 8 | 9 | **8,80** | Bentuk lorong bisa ditebak sebelum kepala ritsleting dibuka. |
 | CB-04 | 9 | 8 | 9 | 9 | 9 | **8,75** | Dua ketinggian air memaksa penonton memilih satu penentu. Gunakan model berpelampung. |
-| CB-05 | 10 | 10 | 9 | 10 | 9 | **9,70** | Ajakan menukar meteran terasa masuk akal sampai dua cara mengukurnya diperlihatkan. |
+| CB-05 | 10 | 10 | 9 | 10 | 9 | **9,70** | Mengelem ujung yang oblak terasa masuk akal sampai dua cara mengukurnya diperlihatkan. |
 | CB-06 | 9 | 9 | 9 | 9 | 8 | **8,90** | Dua tarikan dengan jarak sama mengisolasi pengaruh kecepatan pada model contoh. |
-| CB-07 | 10 | 10 | 9 | 9 | 8 | **9,45** | Jari yang diam dan bunyi klik membangun misteri tanpa perlu banyak dialog. |
+| CB-07 | 10 | 10 | 9 | 9 | 8 | **9,45** | Petugas yang asyik menonton kucing membangun misteri tanpa perlu banyak dialog. |
 | CB-08 | 9 | 10 | 8 | 8 | 8 | **8,80** | Lubang yang sama memberi dua hasil. Ilustrasi perlu menunjukkan perbedaan skala. |
 | CB-09 | 9 | 9 | 8 | 9 | 9 | **8,80** | Menukar posisi panci memberi kesempatan untuk menguji dugaan tentang kompornya. |
-| CB-10 | 9 | 8 | 10 | 8 | 9 | **8,80** | Satu panah yang berpindah dari botol ke belakang kulkas membuat panas mudah diikuti. |
+| CB-10 | 9 | 8 | 10 | 8 | 9 | **8,80** | Kulkas yang dibuka untuk mendinginkan kamar membalik dugaan umum. Satu panah membuat panas mudah diikuti. |
 | CB-11 | 9 | 9 | 10 | 9 | 8 | **9,10** | Jeda sebelum kipas berbalik memberi penonton momen untuk menebak arah. |
 | CB-12 | 9 | 8 | 10 | 9 | 9 | **8,95** | Membandingkan posisi HP dan jarak wajah membuat tebakan bisa diuji di layar. |
 | CB-13 | 10 | 10 | 8 | 9 | 8 | **9,25** | Menambah suara agar lebih sunyi memancing rasa ingin tahu. Pilih satu dengung stabil. |
@@ -72,13 +85,13 @@ Dari 30 ide awal Cara Kerja Benda dan Cerita Kebun sebelum pergantian seri, **28
 | PD-01 | 10 | 9 | 10 | 9 | 9 | **9,50** | Air keluar seketika. Penampang pot menjelaskan kenapa bagian tengah masih kering. |
 | PD-02 | 9 | 9 | 10 | 10 | 9 | **9,35** | Bandingkan dua foto daun yang sama. Penonton bisa mencari pelaku sebelum lampu menyorotnya. |
 | PD-03 | 9 | 10 | 9 | 9 | 8 | **9,15** | Ikuti jalur semut sampai ke tetes manis, lalu ungkap siapa yang menghasilkannya. |
-| PD-04 | 9 | 8 | 10 | 9 | 10 | **9,05** | Alarm siram berbunyi saat hujan. Dua petunjuk visual mengubah keputusan tokoh. |
-| PD-05 | 8 | 9 | 9 | 9 | 9 | **8,70** | Bayangan jemuran bergerak melintasi pot. Penonton memilih tempat dari dua rekaman selang waktu. |
+| PD-04 | 9 | 8 | 10 | 9 | 10 | **9,05** | Alarm siram berbunyi saat hujan. Dul menyiram sambil berpayung, lalu menemukan parit buatannya sendiri. |
+| PD-05 | 8 | 9 | 9 | 9 | 9 | **8,70** | Bayangan sarung bergerak melintasi pot. Rekaman selang waktu membebaskan tetangga dari tuduhan. |
 | PD-06 | 9 | 9 | 10 | 9 | 9 | **9,20** | Dua bungkus berbeda ternyata sama-sama memasok nitrogen. Label menjadi bagian dari lelucon. |
 | PD-07 | 9 | 9 | 9 | 9 | 8 | **8,90** | Ujung akar memancing tebakan. Gumpalan akar yang melingkar memberi bukti kedua. |
-| PD-08 | 9 | 9 | 10 | 9 | 8 | **9,10** | Satu bunga gugur bisa mengecoh. Bidikan dekat membedakan bakal buah yang bertahan dari bunga yang lepas seluruhnya. |
-| PD-09 | 9 | 9 | 9 | 9 | 8 | **8,90** | Letak bercak mengarahkan pemeriksaan. Catatan penyiraman mengungkap masalah yang bisa diperbaiki. |
-| PD-10 | 9 | 9 | 9 | 10 | 9 | **9,15** | Cobek besar dan satu cabai mengembalikan lelucon pembuka sekaligus membuka pilihan musim berikutnya. |
+| PD-08 | 9 | 9 | 10 | 9 | 8 | **9,10** | Dul menyelotip bunga yang gugur, padahal bakal buahnya masih ada. Bidikan dekat membedakan bakal buah yang bertahan dari bunga yang lepas seluruhnya. |
+| PD-09 | 9 | 9 | 9 | 9 | 8 | **8,90** | Letak bercak mengarahkan pemeriksaan. Segelas susu menjadi pengecoh, dan catatan penyiraman mengungkap masalah yang bisa diperbaiki. |
+| PD-10 | 9 | 9 | 9 | 10 | 9 | **9,15** | Janji ke ibu mertua ditepati dengan satu cabai di cobek besar. Pertanyaan soal tomat membuka musim berikutnya. |
 
 ## Cerita Kebun
 

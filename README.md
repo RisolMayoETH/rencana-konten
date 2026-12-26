@@ -2,18 +2,31 @@
 
 Empat seri video pendek interaktif dalam bahasa Indonesia. Mulai dari satu episode per seri, lalu pakai tanggapan penonton untuk memilih episode berikutnya.
 
+## Resep cerita
+
+Penonton bertahan karena ingin tahu nasib tokohnya. Pengetahuannya ikut terbawa. Setiap episode melewati empat langkah.
+
+1. **Taruhan** · Apa ruginya kalau tokoh gagal? Tamu sudah di depan pintu, janji telanjur diucapkan, atau perut sudah lapar.
+2. **Sok tahu** · Tokoh yakin pada dugaan yang salah dan bertindak. Keadaannya makin kacau.
+3. **Terungkap** · Penjelasan muncul saat dibutuhkan, dan tokoh sadar kesalahannya sendiri.
+4. **Punchline** · Kalimat terakhir membalik keadaan atau membuka masalah berikutnya.
+
+Sidang Receh menukar langkah kedua dan ketiga dengan dua fakta yang membalik dukungan penonton. Adab Bareng Piko memakai versi lembutnya, yaitu Piko memilih cara yang terlalu cepat lalu mencoba lagi. [Rincian pola untuk Petani Dadakan](Petani%20Dadakan/README.md#pola-cerita) · [Lembar cek cerita](PENILAIAN.md#uji-cerita)
+
+## Daftar seri
+
 | Seri | Peran penonton | Daftar episode | Naskah tersedia |
 | --- | --- | --- | --- |
-| Sidang Receh | Menjadi hakim dan membela putusannya | [15 perkara](Sidang%20Receh/README.md) | [SR-01 · Ayam gratis](Sidang%20Receh/SR-01.md) |
-| Cara Kerja Benda | Menebak mekanisme sebelum melihat isi benda | [15 pertanyaan](Cara%20Kerja%20Benda/README.md) | [CB-01 · Klik rice cooker](Cara%20Kerja%20Benda/CB-01.md) · [CB-07 · Pompa bensin](Cara%20Kerja%20Benda/CB-07.md) |
-| Petani Dadakan | Membantu Dul mengatasi masalah dari bibit cabai sampai panen | [10 episode musim pertama](Petani%20Dadakan/README.md) | [PD-01 · Cabai layu](Petani%20Dadakan/PD-01.md) · [PD-02 · Pencuri daun](Petani%20Dadakan/PD-02.md) · [PD-03 · Semut](Petani%20Dadakan/PD-03.md) |
+| Sidang Receh | Menjadi hakim, berubah pikiran dua kali, lalu membela putusannya | [15 perkara](Sidang%20Receh/README.md) | [SR-01 · Ayam gratis](Sidang%20Receh/SR-01.md) |
+| Cara Kerja Benda | Menebak apa yang salah dari teori si stickman sebelum isi bendanya terlihat | [15 pertanyaan](Cara%20Kerja%20Benda/README.md) | [CB-01 · Klik rice cooker](Cara%20Kerja%20Benda/CB-01.md) · [CB-07 · Pompa bensin](Cara%20Kerja%20Benda/CB-07.md) |
+| Petani Dadakan | Melihat kesalahan Dul lebih dulu daripada Dul, dari bibit cabai sampai sambal untuk ibu mertua | [10 episode musim pertama](Petani%20Dadakan/README.md) | [PD-01 · Cabai layu](Petani%20Dadakan/PD-01.md) · [PD-02 · Pencuri daun](Petani%20Dadakan/PD-02.md) · [PD-03 · Semut](Petani%20Dadakan/PD-03.md) |
 | Adab Bareng Piko | Anak usia 5–10 tahun membantu Piko lewat ucapan atau gerakan | [15 cerita adab](Adab%20Bareng%20Piko/README.md) | [AP-01 · Krayon kuning](Adab%20Bareng%20Piko/AP-01.md) · [AP-02 · Menara roboh](Adab%20Bareng%20Piko/AP-02.md) |
 
-[Arsip Cerita Kebun](Cerita%20Kebun/README.md) · 15 ide dan dua naskah terdahulu.
+[Arsip Cerita Kebun](Cerita%20Kebun/README.md) · 15 ide dan dua naskah untuk video selingan.
 
 ## Seleksi ide edukatif
 
-[Standar dan penilaian 25 ide aktif](PENILAIAN.md) · Target minimal **8,50/10** untuk Cara Kerja Benda dan Petani Dadakan. Nilai rasa penasaran, kejutan, kedekatan, interaksi dan kemudahan visualisasi. Perbaiki atau ganti ide yang belum mencapai target sebelum menjadwalkannya.
+[Standar dan penilaian 25 ide aktif](PENILAIAN.md) · Target minimal **8,50/10** untuk Cara Kerja Benda dan Petani Dadakan. Nilai rasa penasaran, kejutan, kedekatan, interaksi dan kemudahan visualisasi. Perbaiki atau ganti ide yang belum mencapai target sebelum menjadwalkannya. Setelah naskahnya jadi, periksa juga dengan [uji cerita](PENILAIAN.md#uji-cerita).
 
 Untuk **Adab Bareng Piko**, gunakan [panduan produksi cerita anak](Adab%20Bareng%20Piko/README.md#panduan-produksi). Pastikan anak bisa mengenali masalah, merespons tanpa membaca dan meniru satu tindakan.
 
