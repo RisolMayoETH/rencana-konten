@@ -8,48 +8,40 @@ Benda yang kita pakai setiap hari sering punya satu bagian kecil yang luput dari
 
 ## Daftar episode
 
-[Penilaian per episode](../PENILAIAN.md#cara-kerja-benda) · Ambang **8,50/10**. Skor mengukur daya tarik ide sebelum tayang. Label **Revisi** berarti sudut cerita perlu diperbaiki sebelum penulisan naskah.
+[Penilaian CB-01 sampai CB-15](../PENILAIAN.md#cara-kerja-benda) · Ambang **8,50/10**. Skor mengukur daya tarik ide sebelum tayang. Ide baru dinilai saat akan ditulis naskahnya. Label **Revisi** berarti sudut cerita perlu diperbaiki sebelum penulisan naskah.
 
 Mulai dari situasi yang bisa berakhir memalukan, bukan dari pertanyaan tentang alatnya. Biarkan stickman mencoba teorinya sampai gagal. Beri dua detik untuk menebak, perlihatkan jawabannya di video yang sama, lalu tutup dengan akibat dari kesalahannya. Untuk alat yang punya beberapa rancangan, pilih satu model dan sebutkan jenisnya.
 
 ### Urutan tayang
 
-Dari setiap lima video, tiga murni hiburan dan dua affiliate perlengkapan rumah. Dua video affiliate tidak pernah berurutan, juga saat berganti putaran. Urutan di dalam putaran boleh ditukar selama jaraknya terjaga.
+100 episode dibagi menjadi 20 putaran. Setiap putaran berisi tiga cerita hiburan dan dua affiliate perlengkapan rumah, dan video affiliate tidak pernah berurutan. Tayangkan dari kiri ke kanan, lalu turun ke baris berikutnya. Setiap cerita tamat sendiri, jadi episode boleh ditukar dengan jenis yang sama.
 
-| Putaran | Video 1 | Video 2 | Video 3 | Video 4 | Video 5 |
-| --- | --- | --- | --- | --- | --- |
-| 1 | CB-01 Rice cooker | CB-07 Pompa bensin | CB-09 Panci induksi · **Affiliate** | CB-02 Pulpen klik | CB-05 Meteran · **Affiliate** |
-| 2 | CB-10 Kulkas jadi AC | CB-08 Microwave | CB-06 Gantungan isap · **Affiliate** | CB-11 Kipas menoleh | CB-12 Termos · **Affiliate** |
-| 3 | CB-13 Earphone | CB-04 Tangki toilet | CB-14 Sifon wastafel · **Affiliate** | CB-15 Kipas cincin | CB-03 Alat pel putar · **Affiliate** |
+[60 cerita hiburan](Hiburan.md) · [40 cerita affiliate](Affiliate.md)
 
-### Hiburan
+| Putaran | 1 · Hiburan | 2 · Hiburan | 3 · **Affiliate** | 4 · Hiburan | 5 · **Affiliate** |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | CB-01 Rice cooker | CB-07 Pompa bensin | CB-09 Panci induksi | CB-02 Pulpen klik | CB-05 Meteran |
+| 2 | CB-10 Kulkas jadi AC | CB-08 Microwave | CB-06 Gantungan isap | CB-11 Kipas menoleh | CB-12 Termos |
+| 3 | CB-13 Earphone | CB-04 Tangki toilet | CB-14 Sifon wastafel | CB-15 Kipas cincin | CB-03 Alat pel putar |
+| 4 | CB-16 Penghapus dua warna | CB-17 Keripik isi angin | CB-18 Lampu sensor gerak | CB-19 Gembok | CB-20 Rol bulu |
+| 5 | CB-21 Antena router | CB-22 MCB | CB-23 Tempat sampah peredam | CB-24 Alur ban | CB-25 Penyerap lembap |
+| 6 | CB-26 Pembuka kaleng soda | CB-27 Lubang jendela pesawat | CB-28 Sikat botol | CB-29 Kompas HP | CB-30 Cetakan es silikon |
+| 7 | CB-31 Toren air | CB-32 Helm | CB-33 Tirai magnet | CB-34 Cermin berembun | CB-35 French press |
+| 8 | CB-36 Lift | CB-37 Sidik jari | CB-38 Alas antiselip | CB-39 Galon glug-glug | CB-40 Penutup celah pintu |
+| 9 | CB-41 Pintu otomatis | CB-42 Timbangan badan | CB-43 Penyedot debu kecil | CB-44 Mesin capit | CB-45 Termometer makanan |
+| 10 | CB-46 Remote TV | CB-47 Es batu retak | CB-48 Terminal listrik | CB-49 Kartu tempel | CB-50 Lap mikrofiber |
+| 11 | CB-51 Setrum gagang pintu | CB-52 Mata merah | CB-53 Setrika uap | CB-54 Pensil 2B | CB-55 Pencacah bawang |
+| 12 | CB-56 Popcorn | CB-57 Kode QR | CB-58 Toples kedap udara | CB-59 Mikrofon karaoke | CB-60 Dispenser sabun busa |
+| 13 | CB-61 Lampu berkedip di kamera | CB-62 Stapler | CB-63 Pembuka toples | CB-64 Kaki botol soda | CB-65 Aerator keran |
+| 14 | CB-66 Tutup pulpen | CB-67 GPS | CB-68 Set obeng | CB-69 Token listrik | CB-70 Pengasah pisau |
+| 15 | CB-71 Gigi sepeda | CB-72 Soda dikocok | CB-73 Kantong vakum pakaian | CB-74 Sikat eskalator | CB-75 Jam dinding senyap |
+| 16 | CB-76 Baterai satu persen | CB-77 Toilet pesawat | CB-78 Timbangan dapur | CB-79 Spion | CB-80 Kotak bekal kedap |
+| 17 | CB-81 Cermin dua arah | CB-82 Mesin cuci joget | CB-83 Panci presto | CB-84 Layar sentuh | CB-85 Raket nyamuk |
+| 18 | CB-86 Sedotan panjang | CB-87 Palang parkir | CB-88 Air fryer | CB-89 Termometer tembak | CB-90 Spatula silikon |
+| 19 | CB-91 Kacamata 3D | CB-92 Kalkulator surya | CB-93 Tirai penahan cahaya | CB-94 Telur berputar | CB-95 Pengering sepatu |
+| 20 | CB-96 Barcode | CB-97 HP di gelas | CB-98 Pompa galon | CB-99 Roda berputar mundur | CB-100 Waterpass |
 
-Tidak menjual apa pun. Tugasnya membuat orang tertawa dan mau mengikuti akun.
-
-| Kode | Pembuka dan taruhannya | Teori sok tahu | Adegan yang menjelaskan jawaban | Ajak penonton menebak | Penutup | Skor | Status |
-| --- | --- | --- | --- | --- | --- | ---: | --- |
-| [CB-01](CB-01.md) | Tamu datang lima menit lagi. Rice cooker sudah klik, nasinya masih keras. | “Timernya rusak.” Rice cooker diketok. | Putar balik ke saat air masih mendidih. Ikuti suhu dasar panci sampai tuas meloncat. | Apa pemicunya, waktu atau suhu? | Alatnya benar. Yang salah menakar air adalah stickman. Tamu sudah mulai makan lauk. | 9,50 | Naskah |
-| CB-02 | Ruang ujian hening. Klik. Klik. Semua orang menoleh ke stickman dan pulpennya. | “Pasti ada dua per. Satu buat turun, satu buat naik.” | Warnai satu gigi pengunci. Perlihatkan dua klik dari samping, lalu ulangi dari atas. Pernya cuma satu. | Di klik kedua, bagian mana yang pindah jalur? | Ia terlalu asyik membuktikannya. Klik, klik, klik. Pengawas mengulurkan tangan dan pulpennya disita. | 8,85 | Ide |
-| CB-04 | Dua toilet kos, ukuran tangkinya sama. Yang satu selalu siap duluan, jadi rebutan tiap pagi. | “Yang cepat itu airnya paling kencang.” Stickman memesan toilet cepat untuk seminggu. | Tampilkan dua tangki dengan laju air sama dan posisi pelampung berbeda. Jeda sebelum katup pertama menutup. | Mana yang berhenti dulu, A dengan batas pelampung rendah atau B dengan batas tinggi? | Toilet itu cepat siap karena airnya memang lebih sedikit. Stickman harus menyiram dua kali dan antreannya makin panjang. | 8,75 | Ide |
-| [CB-07](CB-07.md) | Petugas SPBU asyik menonton kucing. Kok bensinnya berhenti sendiri pas penuh? | “Itu feeling. Dua puluh tahun pengalaman.” | Ikuti lubang kecil di ujung nosel sampai aliran udara terputus dan pengunci terlepas. | Lubang sekecil itu buat apa? | “Baru masuk kemarin, Mas.” | 9,45 | Naskah |
-| CB-08 | Stickman memanaskan bakso sambil berlindung di balik panci dan memakai helm. Pintu microwave-nya penuh lubang. | “Lubang berarti bocor.” | Perbesar satu lubang pada kisi logam. Bandingkan panjang gelombang cahaya dan gelombang mikro dengan lebar lubang. | Mana yang panjang gelombangnya lebih pendek dari lebar lubang? | Ia keluar dari persembunyian dengan lega. Baksonya sudah dingin lagi. | 8,80 | Ide |
-| CB-10 | Siang panas, kipas rusak. Stickman membuka pintu kulkas lebar-lebar dan menggelar tikar di depannya. | “AC gratis.” | Ikuti satu panah panas dari dalam kulkas ke bagian belakangnya dengan kondensor luar. Tambahkan panas dari kerja kompresor. | Setelah satu jam, kamarnya lebih dingin atau lebih panas? | Kamarnya malah lebih panas. “Aku baru saja menyalakan pemanas ruangan isi sayur.” | 8,80 | Ide |
-| CB-11 | Satu kipas untuk dua anak kos. Stickman ikut berjalan ke kiri dan kanan supaya selalu kena angin. | “Motornya pasti bolak-balik. Nanti juga capek.” | Lihat dari atas. Motornya berputar satu arah. Tandai satu titik pada roda dan hubungkan ke batang penggerak. Hentikan tepat sebelum arah berubah. | Sesaat setelah titik ini, kipas akan ke kiri atau ke kanan? | Ia menekan tombol pengunci dengan bangga. Kipasnya berhenti, tepat menghadap temannya. | 9,10 | Ide |
-| CB-13 | Penerbangan pagi, stickman harus tidur sebelum rapat. Kabinnya berdengung. | “Lawan pakai suara yang lebih kencang.” Musik dangdut volume penuh. Ia malah ikut bergoyang. | Perlihatkan dengung mesin dan gelombang lawannya. Tumpuk keduanya, lalu sisakan suara yang belum teredam. | Mana yang lebih mudah diredam, dengung stabil atau satu tepuk tangan? | Dengungnya mereda. Hening. Sekarang dengkuran orang di sebelahnya terdengar jelas. | 9,25 | Ide |
-| CB-15 | Stickman bertaruh semangkuk bakso bahwa kipas cincin ini tidak punya baling-baling. | “Tengahnya saja bolong.” Tangannya keluar masuk lingkaran untuk membuktikan. | Geser kamera dari lingkaran kosong ke kaki kipas. Perlihatkan pemutar udara dan celah keluarnya aliran. | Kalau lingkarannya kosong, di mana bagian yang berputar? | “Baling-balingnya ada. Dia cuma ngumpet.” Temannya memesan bakso porsi jumbo. | 9,00 | Ide |
-
-### Affiliate
-
-Nama jenis produk ditebalkan di kolom penutup. Merek, harga dan keunggulannya diisi setelah produknya dipilih.
-
-| Kode | Pembuka dan taruhannya | Teori sok tahu | Adegan yang menjelaskan jawaban | Ajak penonton menebak | Penutup | Skor | Status |
-| --- | --- | --- | --- | --- | --- | ---: | --- |
-| CB-03 | Ibu kos mengecek kamar sepuluh menit lagi. Stickman mengepel dan lantainya jadi kolam. | “Makin basah, makin bersih.” Kain pelnya diperas pakai tangan, dan ember tumpah. | Lihat ember pel putar dari atas. Keranjang menahan kainnya ikut berputar, sedangkan air lolos lewat lubang. | Airnya keluar karena diperas atau karena diputar? | **Alat pel putar.** Lantainya kering tepat waktu. Ibu kos mengangguk. “Kinclong. Sekalian lantai dua sampai empat, ya.” | 8,80 | Ide |
-| CB-05 | Besok rak buatan stickman harus pas di celah dapur. Ujung meterannya oblak. | “Barang rusak.” Ia mengelem ujungnya sampai mati. Raknya jadi, lalu mentok karena selisih setebal kait. | Ukur kotak dengan cara mengait lalu mendorong kait. Kait yang longgar bergeser setebal badannya sendiri supaya kedua ukuran tetap benar. | Kalau kaitnya dilem mati, pengukuran mana yang meleset? | **Meteran baru dengan kait yang bisa bergeser.** Rak kedua pas. Temannya datang membawa lem. “Meteran barumu oblak. Sudah kubetulkan.” | 9,70 | Ide |
-| CB-06 | Tiap tengah malam ada bunyi “gedebuk” dari kamar mandi. Teman sekamar stickman sudah mengemasi koper. | “Kosnya berhantu.” Ia berjaga dengan senter dan panci di kepala. | Gantungan isap jatuh bersama handuk. Udara luar menekan karetnya ke dinding. Udara menyelinap lewat nat keramik dan karet yang retak sampai tekanannya sama. | Yang menahan gantungan itu lem atau udara? | **Gantungan isap baru, ditempel di keramik yang rata.** Malam itu sunyi. Temannya sudah telanjur pindah kos. | 9,05 | Ide |
-| [CB-09](CB-09.md) | Makan malam pertama untuk pacar. Kompor induksi menyala, supnya tetap dingin. | “Kompornya rusak.” Ia langsung menulis ulasan bintang satu. | Kompor membuat medan magnet dan dasar pancinya yang menjadi panas. Bandingkan dasar besi dan aluminium polos, dengan magnet kulkas sebagai petunjuk. | Kalau magnet menempel di panci A saja, mana yang akan panas? | **Panci untuk induksi.** Sup mendidih dan pacarnya senang. Ulasan bintang satunya sudah disukai dua ratus orang. | 8,80 | Naskah |
-| CB-12 | Stickman begadang mengejar tenggat. Setiap kali menoleh, kopinya sudah dingin. | “Kopinya kedinginan.” Gelasnya ia pakaikan jaket, syal dan kaus kaki. Sekarang ia sendiri yang menggigil. | Belah termos dari samping. Panas dari gelas biasa merambat ke luar. Pada termos, ruang hampa di antara dua dinding memutus jalurnya. Tutupnya menahan uap panas. | Di antara dua dinding termos ini isinya apa? | **Termos berdinding ganda hampa udara.** Tugasnya selesai. Ia meneguk kopi dengan bangga, lupa kalau masih panas. | 8,80 | Ide |
-| CB-14 | Calon mertua datang sore ini. Stickman menemukan pipa wastafel yang bengkok dan berisi air. | “Salah pasang.” Pipa bengkoknya dibuang dan diganti yang lurus. Calon mertua mengendus. “Kamu masak apa?” | Belah layar antara pipa lurus dan pipa berlekuk. Air di lekukan menutup jalan udara dari saluran. | Di pipa mana bau dari saluran bisa lebih mudah naik? | **Sifon wastafel, pipa yang memang bengkok.** Baunya reda. “Nah, begini enak. Jadi tadi masak apa?” Stickman belum masak sama sekali. | 9,00 | Ide |
+Kode CB-01 sampai CB-15 berasal dari daftar awal. Mulai CB-16, nomor mengikuti urutan tayang.
 
 ## Khusus episode affiliate
 

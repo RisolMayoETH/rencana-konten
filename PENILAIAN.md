@@ -40,7 +40,7 @@ Untuk Sidang Receh, ganti butir kedua dan keempat dengan dua fakta yang membalik
 
 ## Seri aktif
 
-Ada 15 ide Cara Kerja Benda dan 10 ide Petani Dadakan. Keduanya menggunakan bobot yang sama. Untuk Petani Dadakan, periksa juga apakah solusi pertama membuka kendala yang masuk akal dan hasil tindakan kedua terlihat sebelum cerita ditutup. Skor merupakan perkiraan editorial sebelum tayang.
+Tabel di bawah memuat 15 ide pertama Cara Kerja Benda dan 10 ide Petani Dadakan. Cara Kerja Benda kini punya 100 ide. CB-16 sampai CB-100 dinilai saat akan ditulis naskahnya. Keduanya menggunakan bobot yang sama. Untuk Petani Dadakan, periksa juga apakah solusi pertama membuka kendala yang masuk akal dan hasil tindakan kedua terlihat sebelum cerita ditutup. Skor merupakan perkiraan editorial sebelum tayang.
 
 ## Hasil tinjauan awal
 
