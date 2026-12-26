@@ -4,6 +4,19 @@
 **Target durasi** · … detik  
 **Satu hal yang ingin penonton putuskan atau pahami** · …
 
+## Penilaian ide edukatif
+
+Untuk Cara Kerja Benda dan Cerita Kebun, gunakan [panduan dan rumus](PENILAIAN.md#cara-menilai). Hapus bagian ini untuk Sidang Receh.
+
+| Penasaran 30% | Kejutan 25% | Kedekatan 20% | Interaksi 15% | Visual murah 10% | Skor akhir / 10 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| … | … | … | … | … | … |
+
+**Alasan dan bagian yang perlu diperbaiki** · …  
+**Keputusan** · Lanjut jika skor ≥ 8,50. Jika lebih rendah, revisi atau ganti topik dan nilai ulang.
+
+- [ ] Catat penilaian di [tabel seri](PENILAIAN.md) dan samakan skor serta status di daftar episode.
+
 ## Sebelum menulis
 
 - Pertanyaan pembuka yang bisa dipahami tanpa konteks sebelumnya

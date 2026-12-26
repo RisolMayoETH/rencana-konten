@@ -1,0 +1,82 @@
+# Standar pemilihan ide edukatif
+
+[Kembali ke rencana konten](README.md) · [Cara Kerja Benda](#cara-kerja-benda) · [Cerita Kebun](#cerita-kebun)
+
+Nilai ide sebelum menulis naskah. Skor ini adalah perkiraan editorial berdasarkan pembuka, cara memperlihatkan jawaban dan ajakan untuk menebak. Setelah tayang, gunakan data penonton untuk mengevaluasi perkiraan itu. Sidang Receh memakai format cerita dan voting tersendiri.
+
+## Cara menilai
+
+Beri nilai 1–10 pada tiap kriteria. Gunakan contoh berikut sebagai patokan. Nilai di antaranya boleh dipakai jika ide memenuhi sebagian ciri.
+
+| Kriteria | Bobot | Nilai 5 | Nilai 8 | Nilai 10 |
+| --- | ---: | --- | --- | --- |
+| Rasa penasaran | 30% | Pembuka hanya menyebut topik | Ada pertanyaan yang jelas sejak awal | Gambar pertama sudah menimbulkan pertanyaan yang sulit diabaikan |
+| Unsur kejutan | 25% | Jawaban mudah ditebak | Penjelasan membuka detail tersembunyi | Jawaban mengubah cara penonton memahami adegan pembuka |
+| Kedekatan dengan keseharian | 20% | Perlu konteks khusus | Benda atau pengalaman mudah dikenali | Penonton sering mengalaminya sendiri |
+| Potensi interaksi | 15% | Hanya meminta komentar | Ada tebakan atau pengalaman relevan | Penonton punya alasan kuat untuk memilih, menguji dan membela jawaban |
+| Kemudahan visualisasi AI murah | 10% | Banyak lokasi atau gerak rumit | Satu diagram khusus dengan beberapa lapisan | Aset berulang dan satu gerak sederhana cukup menjelaskan jawaban |
+
+**Skor akhir** = (30 × penasaran + 25 × kejutan + 20 × kedekatan + 15 × interaksi + 10 × visual) ÷ 100.
+
+Contoh CB-01 memperoleh (30 × 10 + 25 × 9 + 20 × 10 + 15 × 9 + 10 × 9) ÷ 100 = **9,50**.
+
+- **8,50 atau lebih** — lanjutkan ke riset atau penulisan. Verifikasi jawaban dan ilustrasi sebelum produksi.
+- **Di bawah 8,50** — beri status **Revisi**. Ubah bagian yang lemah, lalu nilai ulang. Jika belum ada cara yang meyakinkan untuk memperlihatkan jawabannya, ganti topik dengan tetap memakai kode episode.
+- Saat menambah atau merevisi ide, masukkan lima nilai dan alasan di tabel ini. Salin skor akhirnya ke daftar seri dan perbarui status di sana.
+
+## Hasil tinjauan awal
+
+Dari 30 ide, **28 mencapai ambang**. Enam ide mendapat pembuka dan adegan baru. Dua di antaranya masih perlu revisi dan belum dijadwalkan.
+
+| Kode | Sebelum | Sesudah | Perubahan |
+| --- | ---: | ---: | --- |
+| CB-04 | 7,90 | 8,75 | Dua tangki dengan posisi pelampung berbeda. |
+| CB-12 | 8,10 | 8,95 | Bandingkan sudut HP dan jarak wajah. |
+| CK-03 | 8,10 | 8,80 | Dua pot dengan riwayat penyiraman serupa. |
+| CK-06 | 7,85 | 8,25 | Fokus pada lubang di pembungkus. Cari dokumentasi penggunaan jenis kantong ini di kebun. |
+| CK-10 | 8,05 | 9,00 | Pasangkan bentuk biji dengan isi masing-masing buah. |
+| CK-12 | 7,60 | 8,25 | Bandingkan dua arah sayatan. Cari diagram yang memperlihatkan arah pembuluh dari sudut pandang yang sama. |
+
+## Cara Kerja Benda
+
+[Daftar episode dan status produksi](Cara%20Kerja%20Benda/README.md)
+
+| Kode | Penasaran | Kejutan | Kedekatan | Interaksi | Visual | Skor | Catatan editorial |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| CB-01 | 10 | 9 | 10 | 9 | 9 | **9,50** | Nasi masih keras setelah bunyi klik memberi penonton alasan untuk menebak ulang fungsi tuas. |
+| CB-02 | 9 | 8 | 10 | 9 | 8 | **8,85** | Dua tekanan yang sama memberi hasil berbeda. Tandai satu gigi agar geraknya terbaca. |
+| CB-03 | 9 | 8 | 10 | 8 | 9 | **8,80** | Bentuk lorong bisa ditebak sebelum kepala ritsleting dibuka. |
+| CB-04 | 9 | 8 | 9 | 9 | 9 | **8,75** | Dua ketinggian air memaksa penonton memilih satu penentu. Gunakan model berpelampung. |
+| CB-05 | 10 | 10 | 9 | 10 | 9 | **9,70** | Ajakan menukar meteran terasa masuk akal sampai dua cara mengukurnya diperlihatkan. |
+| CB-06 | 9 | 9 | 9 | 9 | 8 | **8,90** | Dua tarikan dengan jarak sama mengisolasi pengaruh kecepatan pada model contoh. |
+| CB-07 | 10 | 10 | 9 | 9 | 8 | **9,45** | Jari yang diam dan bunyi klik membangun misteri tanpa perlu banyak dialog. |
+| CB-08 | 9 | 10 | 8 | 8 | 8 | **8,80** | Lubang yang sama memberi dua hasil. Ilustrasi perlu menunjukkan perbedaan skala. |
+| CB-09 | 9 | 9 | 8 | 9 | 9 | **8,80** | Menukar posisi panci memberi kesempatan untuk menguji dugaan tentang kompornya. |
+| CB-10 | 9 | 8 | 10 | 8 | 9 | **8,80** | Satu panah yang berpindah dari botol ke belakang kulkas membuat panas mudah diikuti. |
+| CB-11 | 9 | 9 | 10 | 9 | 8 | **9,10** | Jeda sebelum kipas berbalik memberi penonton momen untuk menebak arah. |
+| CB-12 | 9 | 8 | 10 | 9 | 9 | **8,95** | Membandingkan posisi HP dan jarak wajah membuat tebakan bisa diuji di layar. |
+| CB-13 | 10 | 10 | 8 | 9 | 8 | **9,25** | Menambah suara agar lebih sunyi memancing rasa ingin tahu. Pilih satu dengung stabil. |
+| CB-14 | 9 | 9 | 9 | 9 | 9 | **9,00** | Jalur bau di dua pipa memperlihatkan manfaat air yang tampak mengganggu. |
+| CB-15 | 10 | 9 | 8 | 9 | 8 | **9,00** | Rambut yang bergerak di depan lingkaran kosong menjadi petunjuk pertama. |
+
+## Cerita Kebun
+
+[Daftar episode dan status produksi](Cerita%20Kebun/README.md)
+
+| Kode | Penasaran | Kejutan | Kedekatan | Interaksi | Visual | Skor | Catatan editorial |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| CK-01 | 10 | 10 | 9 | 9 | 9 | **9,55** | Perjalanan dari bunga sampai ke tanah bisa diikuti lewat satu garis warna. |
+| CK-02 | 9 | 9 | 10 | 9 | 9 | **9,20** | Mata kentang memberi petunjuk yang bisa dicari penonton di dapur. |
+| CK-03 | 9 | 8 | 9 | 10 | 8 | **8,80** | Perbandingan dua pot mengundang pengalaman penonton. Tunjukkan batas kesimpulan dari foto. |
+| CK-04 | 9 | 9 | 10 | 8 | 7 | **8,85** | Kontras buah dan cokelat kuat. Banyak tahap pengolahan membuat ilustrasi lebih mahal. |
+| CK-05 | 9 | 9 | 9 | 10 | 10 | **9,25** | Menggambar sebelum kamera mundur membuat penonton terlibat dalam pengungkapan. |
+| CK-06 | 8 | 8 | 8 | 9 | 9 | **8,25** | Manfaat pembungkus masih umum. Cari satu contoh kebun dengan alasan dan bukti visual yang jelas. |
+| CK-07 | 9 | 9 | 8 | 9 | 9 | **8,80** | Bebek yang disambut petani membalik dugaan awal. Ikuti satu bebek mencari makan. |
+| CK-08 | 10 | 10 | 10 | 9 | 8 | **9,65** | Bungkus benih dan buah tanpa biji langsung menimbulkan pertanyaan. Kartu membantu menjelaskan persilangan. |
+| CK-09 | 10 | 10 | 10 | 9 | 9 | **9,75** | Reaksi manusia dan burung bisa dibandingkan dalam satu bingkai. |
+| CK-10 | 9 | 9 | 9 | 9 | 9 | **9,00** | Dua bentuk biji membuka teka-teki yang bisa dijawab dengan membelah buah. |
+| CK-11 | 9 | 9 | 8 | 9 | 10 | **8,90** | Putar balik satu gambar cengkih sampai menjadi kuncup. Tiga tebakan masuk akal. |
+| CK-12 | 9 | 8 | 7 | 9 | 8 | **8,25** | Arah alur mudah ditebak, tetapi hubungan dengan pembuluh perlu diagram botani yang teruji. |
+| CK-13 | 10 | 10 | 9 | 10 | 9 | **9,70** | Bagian yang tampak seperti buah menjadi pengecoh visual yang kuat. |
+| CK-14 | 10 | 9 | 8 | 9 | 7 | **8,90** | Satu bunga yang harus didatangi petani cukup untuk memancing pertanyaan. Detail anatomi perlu diperiksa. |
+| CK-15 | 10 | 9 | 9 | 9 | 8 | **9,20** | Dua varietas pada satu pohon mendorong penonton mencari sambungan di cabang. |

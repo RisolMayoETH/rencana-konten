@@ -8,6 +8,10 @@ Tiga seri video pendek interaktif dalam bahasa Indonesia. Mulai dari satu episod
 | Cara Kerja Benda | Menebak mekanisme sebelum melihat isi benda | [15 pertanyaan](Cara%20Kerja%20Benda/README.md) | [CB-01 · Klik rice cooker](Cara%20Kerja%20Benda/CB-01.md) · [CB-07 · Pompa bensin](Cara%20Kerja%20Benda/CB-07.md) |
 | Cerita Kebun | Menebak asal hasil panen dan berbagi pengalaman | [15 topik kebun, sawah, dan perkebunan](Cerita%20Kebun/README.md) | [CK-01 · Kacang masuk tanah](Cerita%20Kebun/CK-01.md) · [CK-08 · Semangka tanpa biji](Cerita%20Kebun/CK-08.md) |
 
+## Seleksi ide edukatif
+
+[Standar dan penilaian 30 ide](PENILAIAN.md) · Target minimal **8,50/10** untuk Cara Kerja Benda dan Cerita Kebun. Nilai rasa penasaran, kejutan, kedekatan, interaksi dan kemudahan visualisasi. Perbaiki atau ganti ide yang belum mencapai target sebelum menjadwalkannya.
+
 ## Usulan empat minggu pertama
 
 Setiap baris bisa diproduksi sekaligus. Urutan tayang fleksibel. Jika penonton memilih topik lain, tukar slotnya dan pertahankan kode episode.
@@ -22,7 +26,7 @@ Setiap baris bisa diproduksi sekaligus. Urutan tayang fleksibel. Jika penonton m
 ## Alur kerja
 
 1. Pilih satu kode dari daftar seri. Gunakan [templat episode](TEMPLATE.md) untuk membuat berkas baru di folder seri, misalnya `SR-02.md`. Tautkan kode di tabel ke berkasnya.
-2. Ubah status di tabel seri saat pekerjaan bergerak dari **Ide → Riset → Naskah → Produksi → Terjadwal → Tayang**. Untuk cerita fiksi, langsung susun naskah. Pertanyaan di tahap ide masih perlu diperiksa.
+2. Ubah status di tabel seri saat pekerjaan bergerak dari **Ide → Revisi (jika perlu) → Riset → Naskah → Produksi → Terjadwal → Tayang**. Untuk cerita fiksi, langsung susun naskah. Pertanyaan di tahap ide masih perlu diperiksa.
 3. Buat video vertikal 9:16 berdurasi sekitar 35–45 detik. Gunakan satu narator, teks layar pendek dan aset 2D berulang. Buat gambar tambahan hanya untuk objek atau proses baru. Periksa arah gerak pada diagram hasil AI.
 4. Setelah tayang, masukkan tautan dan hasil pengamatan ke berkas episode. Simpan daftar ide di tabel seri agar status hanya perlu diperbarui di satu tempat.
 
