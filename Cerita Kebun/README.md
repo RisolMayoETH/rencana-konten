@@ -1,5 +1,7 @@
 # Cerita Kebun
 
+> **Arsip** · Seri berkebun kini berlanjut sebagai [Petani Dadakan](../Petani%20Dadakan/README.md). Ide, naskah dan status di bawah disimpan sesuai rencana terdahulu.
+
 [Semua seri](../README.md) · [Naskah pertama](CK-01.md)
 
 Mulai dari benda yang dikenal di dapur atau pasar. Bawa penonton kembali ke kebun, sawah atau perkebunan dan perlihatkan satu proses yang jarang terlihat saat hasil panen sudah dijual.

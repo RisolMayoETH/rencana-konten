@@ -1,6 +1,6 @@
 # Standar pemilihan ide edukatif
 
-[Kembali ke rencana konten](README.md) · [Cara Kerja Benda](#cara-kerja-benda) · [Cerita Kebun](#cerita-kebun)
+[Kembali ke rencana konten](README.md) · [Cara Kerja Benda](#cara-kerja-benda) · [Petani Dadakan](#petani-dadakan) · [Arsip Cerita Kebun](#cerita-kebun)
 
 Nilai ide sebelum menulis naskah. Skor ini adalah perkiraan editorial berdasarkan pembuka, cara memperlihatkan jawaban dan ajakan untuk menebak. Setelah tayang, gunakan data penonton untuk mengevaluasi perkiraan itu. Sidang Receh memakai format cerita dan voting tersendiri.
 
@@ -24,9 +24,13 @@ Contoh CB-01 memperoleh (30 × 10 + 25 × 9 + 20 × 10 + 15 × 9 + 10 × 9) ÷ 1
 - **Di bawah 8,50** — beri status **Revisi**. Ubah bagian yang lemah, lalu nilai ulang. Jika belum ada cara yang meyakinkan untuk memperlihatkan jawabannya, ganti topik dengan tetap memakai kode episode.
 - Saat menambah atau merevisi ide, masukkan lima nilai dan alasan di tabel ini. Salin skor akhirnya ke daftar seri dan perbarui status di sana.
 
+## Seri aktif
+
+Ada 15 ide Cara Kerja Benda dan 10 ide Petani Dadakan. Keduanya menggunakan bobot yang sama. Untuk Petani Dadakan, periksa juga apakah solusi pertama membuka kendala yang masuk akal dan hasil tindakan kedua terlihat sebelum cerita bersambung. Skor merupakan perkiraan editorial sebelum tayang.
+
 ## Hasil tinjauan awal
 
-Dari 30 ide, **28 mencapai ambang**. Enam ide mendapat pembuka dan adegan baru. Dua di antaranya masih perlu revisi dan belum dijadwalkan.
+Dari 30 ide awal Cara Kerja Benda dan Cerita Kebun sebelum pergantian seri, **28 mencapai ambang**. Enam ide mendapat pembuka dan adegan baru. Dua di antaranya masih perlu revisi dan belum dijadwalkan.
 
 | Kode | Sebelum | Sesudah | Perubahan |
 | --- | ---: | ---: | --- |
@@ -59,7 +63,26 @@ Dari 30 ide, **28 mencapai ambang**. Enam ide mendapat pembuka dan adegan baru. 
 | CB-14 | 9 | 9 | 9 | 9 | 9 | **9,00** | Jalur bau di dua pipa memperlihatkan manfaat air yang tampak mengganggu. |
 | CB-15 | 10 | 9 | 8 | 9 | 8 | **9,00** | Rambut yang bergerak di depan lingkaran kosong menjadi petunjuk pertama. |
 
+## Petani Dadakan
+
+[Daftar episode dan status produksi](Petani%20Dadakan/README.md)
+
+| Kode | Penasaran | Kejutan | Kedekatan | Interaksi | Visual | Skor | Catatan editorial |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| PD-01 | 10 | 9 | 10 | 9 | 9 | **9,50** | Air keluar seketika. Penampang pot menjelaskan kenapa bagian tengah masih kering. |
+| PD-02 | 9 | 9 | 10 | 10 | 9 | **9,35** | Bandingkan dua foto daun yang sama. Penonton bisa mencari pelaku sebelum lampu menyorotnya. |
+| PD-03 | 9 | 10 | 9 | 9 | 8 | **9,15** | Ikuti jalur semut sampai ke tetes manis, lalu ungkap siapa yang menghasilkannya. |
+| PD-04 | 9 | 8 | 10 | 9 | 10 | **9,05** | Alarm siram berbunyi saat hujan. Dua petunjuk visual mengubah keputusan tokoh. |
+| PD-05 | 8 | 9 | 9 | 9 | 9 | **8,70** | Bayangan jemuran bergerak melintasi pot. Penonton memilih tempat dari dua rekaman selang waktu. |
+| PD-06 | 9 | 9 | 10 | 9 | 9 | **9,20** | Dua bungkus berbeda ternyata sama-sama memasok nitrogen. Label menjadi bagian dari lelucon. |
+| PD-07 | 9 | 9 | 9 | 9 | 8 | **8,90** | Ujung akar memancing tebakan. Gumpalan akar yang melingkar memberi bukti kedua. |
+| PD-08 | 9 | 9 | 10 | 9 | 8 | **9,10** | Satu bunga gugur bisa mengecoh. Bidikan dekat membedakan bakal buah yang bertahan dari bunga yang lepas seluruhnya. |
+| PD-09 | 9 | 9 | 9 | 9 | 8 | **8,90** | Letak bercak mengarahkan pemeriksaan. Catatan penyiraman mengungkap masalah yang bisa diperbaiki. |
+| PD-10 | 9 | 9 | 9 | 10 | 9 | **9,15** | Cobek besar dan satu cabai mengembalikan lelucon pembuka sekaligus membuka pilihan musim berikutnya. |
+
 ## Cerita Kebun
+
+**Arsip** · Penilaian sebelum seri berganti menjadi Petani Dadakan.
 
 [Daftar episode dan status produksi](Cerita%20Kebun/README.md)
 

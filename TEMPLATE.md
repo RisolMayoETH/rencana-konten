@@ -6,7 +6,7 @@
 
 ## Penilaian ide edukatif
 
-Untuk Cara Kerja Benda dan Cerita Kebun, gunakan [panduan dan rumus](PENILAIAN.md#cara-menilai). Hapus bagian penilaian ini untuk Sidang Receh dan Adab Bareng Piko.
+Untuk Cara Kerja Benda dan Petani Dadakan, gunakan [panduan dan rumus](PENILAIAN.md#cara-menilai). Hapus bagian penilaian ini untuk Sidang Receh dan Adab Bareng Piko.
 
 | Penasaran 30% | Kejutan 25% | Kedekatan 20% | Interaksi 15% | Visual murah 10% | Skor akhir / 10 |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -16,6 +16,17 @@ Untuk Cara Kerja Benda dan Cerita Kebun, gunakan [panduan dan rumus](PENILAIAN.m
 **Keputusan** · Lanjut jika skor ≥ 8,50. Jika lebih rendah, revisi atau ganti topik dan nilai ulang.
 
 - [ ] Catat penilaian di [tabel seri](PENILAIAN.md) dan samakan skor serta status di daftar episode.
+
+## Khusus Petani Dadakan
+
+Ikuti [pola cerita](Petani%20Dadakan/README.md#pola-cerita) dan [contoh PD-01](Petani%20Dadakan/PD-01.md). Hapus bagian ini untuk seri lain.
+
+- Masalah yang terlihat sejak awal dan petunjuk dari episode sebelumnya · …
+- Pemeriksaan dan tindakan pertama Dul · …
+- Kendala yang baru terlihat setelah tindakan itu · …
+- Pertanyaan untuk penonton dan jeda dua detik · …
+- Langkah kedua, batas penerapan dan hasil yang bisa diperiksa · …
+- Jeda waktu dan gambar terakhir untuk membuka episode berikutnya · …
 
 ## Khusus Adab Bareng Piko
 

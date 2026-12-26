@@ -6,25 +6,27 @@ Empat seri video pendek interaktif dalam bahasa Indonesia. Mulai dari satu episo
 | --- | --- | --- | --- |
 | Sidang Receh | Menjadi hakim dan membela putusannya | [15 perkara](Sidang%20Receh/README.md) | [SR-01 · Ayam gratis](Sidang%20Receh/SR-01.md) |
 | Cara Kerja Benda | Menebak mekanisme sebelum melihat isi benda | [15 pertanyaan](Cara%20Kerja%20Benda/README.md) | [CB-01 · Klik rice cooker](Cara%20Kerja%20Benda/CB-01.md) · [CB-07 · Pompa bensin](Cara%20Kerja%20Benda/CB-07.md) |
-| Cerita Kebun | Menebak asal hasil panen dan berbagi pengalaman | [15 topik kebun, sawah, dan perkebunan](Cerita%20Kebun/README.md) | [CK-01 · Kacang masuk tanah](Cerita%20Kebun/CK-01.md) · [CK-08 · Semangka tanpa biji](Cerita%20Kebun/CK-08.md) |
+| Petani Dadakan | Membantu Dul mengatasi masalah dari bibit cabai sampai panen | [10 episode musim pertama](Petani%20Dadakan/README.md) | [PD-01 · Cabai layu](Petani%20Dadakan/PD-01.md) · [PD-02 · Pencuri daun](Petani%20Dadakan/PD-02.md) · [PD-03 · Semut](Petani%20Dadakan/PD-03.md) |
 | Adab Bareng Piko | Anak usia 5–10 tahun membantu Piko lewat ucapan atau gerakan | [15 cerita adab](Adab%20Bareng%20Piko/README.md) | [AP-01 · Krayon kuning](Adab%20Bareng%20Piko/AP-01.md) · [AP-02 · Menara roboh](Adab%20Bareng%20Piko/AP-02.md) |
+
+[Arsip Cerita Kebun](Cerita%20Kebun/README.md) · 15 ide dan dua naskah terdahulu.
 
 ## Seleksi ide edukatif
 
-[Standar dan penilaian 30 ide](PENILAIAN.md) · Target minimal **8,50/10** untuk Cara Kerja Benda dan Cerita Kebun. Nilai rasa penasaran, kejutan, kedekatan, interaksi dan kemudahan visualisasi. Perbaiki atau ganti ide yang belum mencapai target sebelum menjadwalkannya.
+[Standar dan penilaian 25 ide aktif](PENILAIAN.md) · Target minimal **8,50/10** untuk Cara Kerja Benda dan Petani Dadakan. Nilai rasa penasaran, kejutan, kedekatan, interaksi dan kemudahan visualisasi. Perbaiki atau ganti ide yang belum mencapai target sebelum menjadwalkannya.
 
 Untuk **Adab Bareng Piko**, gunakan [panduan produksi cerita anak](Adab%20Bareng%20Piko/README.md#panduan-produksi). Pastikan anak bisa mengenali masalah, merespons tanpa membaca dan meniru satu tindakan.
 
 ## Usulan empat minggu pertama
 
-Setiap baris bisa diproduksi sekaligus. Urutan tayang fleksibel. Jika penonton memilih topik lain, tukar slotnya dan pertahankan kode episode.
+Setiap baris bisa diproduksi sekaligus. Pertahankan urutan Petani Dadakan agar penutup setiap cerita tersambung ke episode berikutnya. Untuk seri lain, tukar slot sesuai tanggapan penonton dan pertahankan kode episode.
 
-| Pekan | Senin · Sidang Receh | Rabu · Cara Kerja Benda | Sabtu · Cerita Kebun | Minggu · Adab Bareng Piko |
+| Pekan | Senin · Sidang Receh | Rabu · Cara Kerja Benda | Sabtu · Petani Dadakan | Minggu · Adab Bareng Piko |
 | --- | --- | --- | --- | --- |
-| 1 | SR-01 Ayam gratis | CB-01 Rice cooker | CK-01 Kacang tanah | AP-01 Krayon kuning |
-| 2 | SR-02 Kulit ayam | CB-02 Pulpen klik | CK-02 Kentang dan ubi | AP-02 Menara roboh |
-| 3 | SR-03 Menu terserah | CB-07 Pompa bensin | CK-08 Semangka tanpa biji | AP-03 Giliran bicara |
-| 4 | SR-04 Bensin motor | CB-05 Ujung meteran | CK-13 Jambu mete | AP-04 Antre perosotan |
+| 1 | SR-01 Ayam gratis | CB-01 Rice cooker | PD-01 Cabai layu | AP-01 Krayon kuning |
+| 2 | SR-02 Kulit ayam | CB-02 Pulpen klik | PD-02 Pencuri daun | AP-02 Menara roboh |
+| 3 | SR-03 Menu terserah | CB-07 Pompa bensin | PD-03 Semut di pucuk | AP-03 Giliran bicara |
+| 4 | SR-04 Bensin motor | CB-05 Ujung meteran | PD-04 Daun kuning | AP-04 Antre perosotan |
 
 ## Alur kerja
 
