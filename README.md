@@ -2,11 +2,11 @@
 
 Tiga seri video pendek interaktif dalam bahasa Indonesia. Mulai dari satu episode per seri, lalu pakai tanggapan penonton untuk memilih episode berikutnya.
 
-| Seri | Peran penonton | Daftar episode | Naskah pertama |
+| Seri | Peran penonton | Daftar episode | Naskah tersedia |
 | --- | --- | --- | --- |
 | Sidang Receh | Menjadi hakim dan membela putusannya | [15 perkara](Sidang%20Receh/README.md) | [SR-01 · Ayam gratis](Sidang%20Receh/SR-01.md) |
-| Cara Kerja Benda | Menebak mekanisme sebelum melihat isi benda | [15 pertanyaan](Cara%20Kerja%20Benda/README.md) | [CB-01 · Klik rice cooker](Cara%20Kerja%20Benda/CB-01.md) |
-| Cerita Kebun | Menebak asal hasil panen dan berbagi pengalaman | [15 topik kebun, sawah, dan perkebunan](Cerita%20Kebun/README.md) | [CK-01 · Kacang masuk tanah](Cerita%20Kebun/CK-01.md) |
+| Cara Kerja Benda | Menebak mekanisme sebelum melihat isi benda | [15 pertanyaan](Cara%20Kerja%20Benda/README.md) | [CB-01 · Klik rice cooker](Cara%20Kerja%20Benda/CB-01.md) · [CB-07 · Pompa bensin](Cara%20Kerja%20Benda/CB-07.md) |
+| Cerita Kebun | Menebak asal hasil panen dan berbagi pengalaman | [15 topik kebun, sawah, dan perkebunan](Cerita%20Kebun/README.md) | [CK-01 · Kacang masuk tanah](Cerita%20Kebun/CK-01.md) · [CK-08 · Semangka tanpa biji](Cerita%20Kebun/CK-08.md) |
 
 ## Usulan empat minggu pertama
 
@@ -16,8 +16,8 @@ Setiap baris bisa diproduksi sekaligus. Urutan tayang fleksibel. Jika penonton m
 | --- | --- | --- | --- |
 | 1 | SR-01 Ayam gratis | CB-01 Rice cooker | CK-01 Kacang tanah |
 | 2 | SR-02 Kulit ayam | CB-02 Pulpen klik | CK-02 Kentang dan ubi |
-| 3 | SR-03 Menu terserah | CB-03 Ritsleting | CK-03 Bunga cabai |
-| 4 | SR-04 Bensin motor | CB-04 Tangki toilet | CK-04 Buah kakao |
+| 3 | SR-03 Menu terserah | CB-07 Pompa bensin | CK-08 Semangka tanpa biji |
+| 4 | SR-04 Bensin motor | CB-05 Ujung meteran | CK-13 Jambu mete |
 
 ## Alur kerja
 

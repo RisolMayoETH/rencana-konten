@@ -6,25 +6,34 @@ Benda yang kita pakai setiap hari sering punya satu bagian kecil yang luput dari
 
 ## Daftar episode
 
-Kolom visual berisi arahan riset dan ilustrasi. Tentukan jenis alat yang akan digambar sebelum menulis jawaban.
+Tampilkan pertanyaan di detik pertama. Beri dua detik untuk menebak, lalu perlihatkan jawabannya di video yang sama. Untuk alat yang punya beberapa rancangan, pilih satu model dan sebutkan jenisnya.
 
-| Kode | Pertanyaan pembuka | Visual utama | Interaksi penonton | Status |
+| Kode | Pembuka | Adegan yang menjelaskan jawaban | Ajak penonton menebak | Status |
 | --- | --- | --- | --- | --- |
-| [CB-01](CB-01.md) | Kok rice cooker bisa klik padahal kita tak pernah setel waktu? | Air, grafik suhu dan sakelar | Waktu atau suhu? | Naskah |
-| CB-02 | Tombol pulpen ditekan ke arah yang sama. Kenapa ujungnya bergantian keluar dan masuk? | Perbesar alur pengunci dan pegas pada satu model pulpen klik | Tandai bagian yang menurutmu berputar | Ide |
-| CB-03 | Kenapa satu tarikan ritsleting bisa menyatukan dua barisan gigi? | Jalur di dalam kepala ritsleting dari atas | Tebak bentuk lorongnya, Y atau I | Ide |
-| CB-04 | Siapa yang mematikan keran di dalam tangki toilet? | Naikkan permukaan air di tangki berpelampung | Tunjuk bagian yang bergerak lebih dulu | Ide |
-| CB-05 | Kok ujung meteran bisa digeser sedikit? | Ukur sisi luar dan sisi dalam kotak yang sama | Longgar atau sengaja? | Ide |
-| CB-06 | Kenapa sabuk pengaman lancar ditarik pelan, tapi mengunci saat disentak? | Bekukan gulungan pada model yang sensitif terhadap tarikan | Pilih titik pengunci di gambar | Ide |
-| CB-07 | Bagaimana sabun cair bisa naik saat kepala pompa ditekan ke bawah? | Dua warna untuk langkah tekan dan lepas | Kapan ruang pompa terisi lagi? | Ide |
-| CB-08 | Apa yang bergerak ketika kita memutar leher botol semprot? | Bandingkan jalur keluar mode kabut dan pancaran pada satu nosel | Pilih pola air sebelum tombol ditekan | Ide |
-| CB-09 | Kenapa pintu kulkas terasa ditarik saat hampir menutup? | Perbesar penampang karet pintu magnetis | Tebak lokasi magnetnya | Ide |
-| CB-10 | Kenapa badan belakang kulkas bisa hangat saat bagian dalamnya dingin? | Ikuti panah perpindahan panas pada model berkondensor belakang | Ke mana panas dari minuman pergi? | Ide |
-| CB-11 | Kenapa kipas meja bisa menoleh lalu balik arah, padahal baling-balingnya terus berputar? | Tampak atas roda gigi dan batang penghubung | Tebak titik saat kepala kipas berbalik | Ide |
-| CB-12 | Kenapa pintu berpenutup hidraulis bisa melambat menjelang rapat? | Bandingkan dua tahap gerak pada model yang sesuai | Tandai detik perubahan kecepatan | Ide |
-| CB-13 | Kenapa sedotan yang retak kecil susah dipakai? | Ikuti gelembung pada sedotan bening | Mana yang bocor, atas atau bawah permukaan air? | Ide |
-| CB-14 | Kok air di leher angsa bawah wastafel tidak ikut habis? | Ikuti satu tetes melewati belokan pipa | Gambar garis tempat air berhenti | Ide |
-| CB-15 | Bagaimana payung lipat bisa memendek dua kali? | Beri warna berbeda pada setiap ruas dan engsel | Pilih bagian yang bergeser dan yang berputar | Ide |
+| [CB-01](CB-01.md) | Rice cooker sudah klik, tapi nasinya masih keras. Kok bisa? | Putar balik ke saat air masih mendidih. Ikuti suhu dasar panci sampai tuas meloncat. | Apa pemicunya, waktu atau suhu? | Naskah |
+| CB-02 | Jempolmu cuma bisa menekan ke bawah. Siapa yang membuat ujung pulpen naik lagi? | Warnai satu gigi pengunci. Perlihatkan dua klik dari samping, lalu ulangi dari atas. | Di klik kedua, bagian mana yang pindah jalur? | Ide |
+| CB-03 | Satu tarikan bisa menyatukan puluhan gigi. Coba intip kepala ritsletingnya. | Bekukan tiga pasang gigi di tengah kepala ritsleting. Buka penutup dan lacak jalurnya. | Gambar lorongnya dalam hati. Mirip huruf I atau Y? | Ide |
+| CB-04 | Air di tangki toilet selalu berhenti di garis yang sama. Siapa yang menutup kerannya? | Tandai ketinggian air. Ikuti pelampung sampai katup bergerak. | Kalau permukaan air turun sedikit, apa yang bergerak dulu? | Ide |
+| CB-05 | Ujung meteran baru ini sudah oblak. Perlu ditukar? | Ukur kotak dengan cara mengait lalu mendorong kait. Perbesar pergeseran titik nol. | Kalau kaitnya dilem mati, pengukuran mana yang meleset? | Ide |
+| CB-06 | Sabuk pengaman bisa ditarik sampai panjang. Kok pas disentak sedikit malah macet? | Putar dua rekaman animasi gulungan berdampingan. Perbesar pengunci pada tipe yang peka terhadap kecepatan tarikan. | Jarak tarik sama. Mana yang terkunci lebih dulu? | Ide |
+| [CB-07](CB-07.md) | Tangki hampir penuh. Jari petugas masih diam. Kok bensinnya berhenti sendiri? | Ikuti lubang kecil di ujung nosel sampai aliran udara terputus dan pengunci terlepas. | Yang memberi tanda, pelampung di tangki atau lubang di ujung nosel? | Naskah |
+| CB-08 | Pintu microwave penuh lubang kecil. Kenapa kita bisa melihat makanan, tapi gelombang pemanasnya tertahan? | Perbesar satu lubang pada kisi logam. Bandingkan panjang gelombang cahaya dan gelombang mikro dengan lebar lubang. | Mana yang panjang gelombangnya lebih pendek dari lebar lubang? | Ide |
+| CB-09 | Kompor induksinya sama. Kenapa air di satu panci mendidih, sementara yang lain tetap dingin? | Tukar posisi panci. Perlihatkan dasar besi dan aluminium polos, lalu tampilkan petunjuk magnet. | Kalau magnet menempel di panci A saja, mana yang akan panas? | Ide |
+| CB-10 | Kita memasukkan air hangat ke kulkas. Panasnya pindah ke mana? | Ikuti satu panah dari botol ke bagian belakang kulkas dengan kondensor luar. Bedakan panas dari kerja kompresor. | Tebak bagian mana yang membuang panas ke ruangan. | Ide |
+| CB-11 | Motornya terus berputar satu arah. Kenapa kepala kipas bisa belok balik? | Lihat dari atas. Tandai satu titik pada roda dan hubungkan ke batang penggerak. Hentikan tepat sebelum arah berubah. | Sesaat setelah titik ini, kipas akan ke kiri atau ke kanan? | Ide |
+| CB-12 | Setiap telepon didekatkan ke telinga, layar HP ini padam. Bagaimana HP tahu pipimu ada di sana? | Buat dua gambar HP saat panggilan biasa. Geser wajah mendekat lalu sorot area sensor jarak pada model contoh. | Kalau HP tetap tegak dan wajah menjauh, apa layar menyala lagi? | Ide |
+| CB-13 | Bagaimana earphone bikin kabin pesawat lebih sunyi dengan menambah suara? | Perlihatkan dengung mesin dan gelombang lawannya. Tumpuk keduanya, lalu sisakan suara yang belum teredam. | Mana yang lebih mudah diredam, dengung stabil atau satu tepuk tangan? | Ide |
+| CB-14 | Ada air menggenang di bawah wastafel yang lancar. Kalau pipanya diluruskan, apa yang hilang? | Belah layar antara pipa lurus dan pipa berlekuk. Lacak jalur udara dari saluran setelah air berhenti. | Di pipa mana bau dari saluran bisa lebih mudah naik? | Ide |
+| CB-15 | Tengah kipas ini bolong. Dari mana datangnya angin yang bikin rambutmu berantakan? | Geser kamera dari lingkaran kosong ke kaki kipas. Perlihatkan pemutar udara dan celah keluarnya aliran. | Kalau lingkarannya kosong, di mana bagian yang berputar? | Ide |
+
+## Bahan riset
+
+- **CB-07** · Pemutus aliran otomatis — [Petroleum Equipment Institute](https://pei.org/wiki_pei/automatic-nozzle/)
+- **CB-08** · Kisi logam dan panjang gelombang — [University of Waterloo](https://uwaterloo.ca/centre-advanced-science-education/news/microwaving-chocolate-bar)
+- **CB-09** · Bahan dasar panci dan induksi — [ENERGY STAR](https://www.energystar.gov/products/electric_cooking_products)
+- **CB-12** · Sensor jarak saat panggilan — [Samsung](https://www.samsung.com/us/support/troubleshoot/TSG10004936/)
+- **CB-13** · Peredaman bising aktif dan batasnya — [Sony](https://www.sony.com/electronics/support/wireless-headphones-bluetooth-headphones/wh-1000xm4c/articles/00203389)
+- **CB-15** · Aliran udara dan mekanisme kipas cincin — [Dyson](https://www.dyson.co.uk/fans-and-heaters/cool)
 
 ## Pola produksi
 
