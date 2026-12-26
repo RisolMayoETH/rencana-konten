@@ -20,7 +20,7 @@ Sidang Receh menukar langkah kedua dan ketiga dengan dua fakta yang membalik duk
 | Seri | Peran penonton | Daftar episode | Naskah tersedia |
 | --- | --- | --- | --- |
 | Sidang Receh | Menjadi hakim, berubah pikiran dua kali, lalu membela putusannya | [15 perkara](Sidang%20Receh/README.md) | [SR-01 · Ayam gratis](Sidang%20Receh/SR-01.md) |
-| Cara Kerja Benda | Menebak apa yang salah dari teori si stickman sebelum isi bendanya terlihat | [15 pertanyaan](Cara%20Kerja%20Benda/README.md) | [CB-01 · Klik rice cooker](Cara%20Kerja%20Benda/CB-01.md) · [CB-07 · Pompa bensin](Cara%20Kerja%20Benda/CB-07.md) |
+| Cara Kerja Benda | Menebak apa yang salah dari teori si stickman sebelum isi bendanya terlihat | [15 cerita, 6 di antaranya affiliate](Cara%20Kerja%20Benda/README.md#urutan-tayang) | [CB-01 · Klik rice cooker](Cara%20Kerja%20Benda/CB-01.md) · [CB-07 · Pompa bensin](Cara%20Kerja%20Benda/CB-07.md) · [CB-09 · Panci induksi, affiliate](Cara%20Kerja%20Benda/CB-09.md) |
 | Petani Dadakan | Melihat kesalahan Dul lebih dulu daripada Dul, dari bibit cabai sampai sambal untuk ibu mertua | [10 episode](Petani%20Dadakan/README.md) | [PD-01 · Cabai layu](Petani%20Dadakan/PD-01.md) · [PD-02 · Pencuri daun](Petani%20Dadakan/PD-02.md) · [PD-03 · Semut](Petani%20Dadakan/PD-03.md) |
 | Adab Bareng Piko | Anak usia 5–10 tahun membantu Piko lewat ucapan atau gerakan | [15 cerita adab](Adab%20Bareng%20Piko/README.md) | [AP-01 · Krayon kuning](Adab%20Bareng%20Piko/AP-01.md) · [AP-02 · Menara roboh](Adab%20Bareng%20Piko/AP-02.md) |
 
@@ -34,14 +34,14 @@ Untuk **Adab Bareng Piko**, gunakan [panduan produksi cerita anak](Adab%20Bareng
 
 ## Usulan empat minggu pertama
 
-Setiap baris bisa diproduksi sekaligus. Setiap episode berdiri sendiri, jadi urutannya bebas. Tukar slot sesuai tanggapan penonton dan pertahankan kode episode.
+Setiap baris bisa diproduksi sekaligus. Setiap episode berdiri sendiri, jadi urutannya bebas. Tukar slot sesuai tanggapan penonton dan pertahankan kode episode. Untuk Cara Kerja Benda, ikuti [urutan tayang](Cara%20Kerja%20Benda/README.md#urutan-tayang) supaya dua video affiliate tidak berurutan. Video affiliate berikutnya, CB-05, jatuh di pekan kelima.
 
 | Pekan | Senin · Sidang Receh | Rabu · Cara Kerja Benda | Sabtu · Petani Dadakan | Minggu · Adab Bareng Piko |
 | --- | --- | --- | --- | --- |
 | 1 | SR-01 Ayam gratis | CB-01 Rice cooker | PD-01 Cabai layu | AP-01 Krayon kuning |
-| 2 | SR-02 Kulit ayam | CB-02 Pulpen klik | PD-02 Pencuri daun | AP-02 Menara roboh |
-| 3 | SR-03 Menu terserah | CB-07 Pompa bensin | PD-03 Semut di pucuk | AP-03 Giliran bicara |
-| 4 | SR-04 Bensin motor | CB-05 Ujung meteran | PD-04 Daun kuning | AP-04 Antre perosotan |
+| 2 | SR-02 Kulit ayam | CB-07 Pompa bensin | PD-02 Pencuri daun | AP-02 Menara roboh |
+| 3 | SR-03 Menu terserah | CB-09 Panci induksi (affiliate) | PD-03 Semut di pucuk | AP-03 Giliran bicara |
+| 4 | SR-04 Bensin motor | CB-02 Pulpen klik | PD-04 Daun kuning | AP-04 Antre perosotan |
 
 ## Alur kerja
 

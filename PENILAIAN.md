@@ -26,7 +26,7 @@ Contoh CB-01 memperoleh (30 × 10 + 25 × 9 + 20 × 10 + 15 × 9 + 10 × 9) ÷ 1
 
 ## Uji cerita
 
-Skor di atas menilai idenya. Lembar ini menilai naskahnya. Skor yang tercatat belum dinilai ulang setelah cerita diperbarui.
+Skor di atas menilai idenya. Lembar ini menilai naskahnya. Skor yang tercatat belum dinilai ulang setelah cerita diperbarui, kecuali CB-03, CB-06 dan CB-12 yang topiknya baru.
 
 - [ ] Dalam enam detik pertama, penonton tahu apa yang bisa hilang atau memalukan bagi tokohnya.
 - [ ] Tokoh melakukan sesuatu yang keliru dengan penuh keyakinan, dan akibatnya terlihat di gambar.
@@ -44,7 +44,7 @@ Ada 15 ide Cara Kerja Benda dan 10 ide Petani Dadakan. Keduanya menggunakan bobo
 
 ## Hasil tinjauan awal
 
-Dari 30 ide awal Cara Kerja Benda dan Cerita Kebun sebelum pergantian seri, **28 mencapai ambang**. Enam ide mendapat pembuka dan adegan baru. Dua di antaranya masih perlu revisi dan belum dijadwalkan.
+Dari 30 ide awal Cara Kerja Benda dan Cerita Kebun sebelum pergantian seri, **28 mencapai ambang**. Enam ide mendapat pembuka dan adegan baru. Dua di antaranya masih perlu revisi dan belum dijadwalkan. Tabel ini adalah catatan lama. Topik CB-12 kemudian diganti menjadi termos.
 
 | Kode | Sebelum | Sesudah | Perubahan |
 | --- | ---: | ---: | --- |
@@ -63,16 +63,16 @@ Dari 30 ide awal Cara Kerja Benda dan Cerita Kebun sebelum pergantian seri, **28
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | CB-01 | 10 | 9 | 10 | 9 | 9 | **9,50** | Nasi masih keras saat tamu hampir tiba memberi alasan untuk menebak ulang fungsi tuas. |
 | CB-02 | 9 | 8 | 10 | 9 | 8 | **8,85** | Dua tekanan yang sama memberi hasil berbeda. Tandai satu gigi agar geraknya terbaca. |
-| CB-03 | 9 | 8 | 10 | 8 | 9 | **8,80** | Bentuk lorong bisa ditebak sebelum kepala ritsleting dibuka. |
+| CB-03 | 9 | 8 | 10 | 8 | 9 | **8,80** | Affiliate. Topik ritsleting diganti alat pel putar. Air yang lolos dari keranjang mudah dilihat dari atas. |
 | CB-04 | 9 | 8 | 9 | 9 | 9 | **8,75** | Dua ketinggian air memaksa penonton memilih satu penentu. Gunakan model berpelampung. |
 | CB-05 | 10 | 10 | 9 | 10 | 9 | **9,70** | Mengelem ujung yang oblak terasa masuk akal sampai dua cara mengukurnya diperlihatkan. |
-| CB-06 | 9 | 9 | 9 | 9 | 8 | **8,90** | Dua tarikan dengan jarak sama mengisolasi pengaruh kecepatan pada model contoh. |
+| CB-06 | 10 | 8 | 9 | 9 | 9 | **9,05** | Affiliate. Topik sabuk pengaman diganti gantungan isap. Bunyi misterius tengah malam langsung memancing tebakan. |
 | CB-07 | 10 | 10 | 9 | 9 | 8 | **9,45** | Petugas yang asyik menonton kucing membangun misteri tanpa perlu banyak dialog. |
 | CB-08 | 9 | 10 | 8 | 8 | 8 | **8,80** | Lubang yang sama memberi dua hasil. Ilustrasi perlu menunjukkan perbedaan skala. |
 | CB-09 | 9 | 9 | 8 | 9 | 9 | **8,80** | Menukar posisi panci memberi kesempatan untuk menguji dugaan tentang kompornya. |
 | CB-10 | 9 | 8 | 10 | 8 | 9 | **8,80** | Kulkas yang dibuka untuk mendinginkan kamar membalik dugaan umum. Satu panah membuat panas mudah diikuti. |
 | CB-11 | 9 | 9 | 10 | 9 | 8 | **9,10** | Jeda sebelum kipas berbalik memberi penonton momen untuk menebak arah. |
-| CB-12 | 9 | 8 | 10 | 9 | 9 | **8,95** | Membandingkan posisi HP dan jarak wajah membuat tebakan bisa diuji di layar. |
+| CB-12 | 9 | 8 | 10 | 8 | 9 | **8,80** | Affiliate. Topik sensor HP diganti termos. Gelas berjaket menjadi gambar pembuka yang lucu. |
 | CB-13 | 10 | 10 | 8 | 9 | 8 | **9,25** | Menambah suara agar lebih sunyi memancing rasa ingin tahu. Pilih satu dengung stabil. |
 | CB-14 | 9 | 9 | 9 | 9 | 9 | **9,00** | Jalur bau di dua pipa memperlihatkan manfaat air yang tampak mengganggu. |
 | CB-15 | 10 | 9 | 8 | 9 | 8 | **9,00** | Rambut yang bergerak di depan lingkaran kosong menjadi petunjuk pertama. |

@@ -28,6 +28,16 @@ Untuk Cara Kerja Benda dan Petani Dadakan, gunakan [panduan dan rumus](PENILAIAN
 
 - [ ] Catat penilaian di [tabel seri](PENILAIAN.md) dan samakan skor serta status di daftar episode.
 
+## Khusus episode affiliate
+
+Hanya untuk Cara Kerja Benda. Ikuti [aturannya](Cara%20Kerja%20Benda/README.md#khusus-episode-affiliate) dan [contoh CB-09](Cara%20Kerja%20Benda/CB-09.md). Hapus bagian ini untuk episode hiburan.
+
+- Jenis produk dan masalah cerita yang diselesaikannya · …
+- Tautan produk TikTok Shop dan Shopee · …
+- Klaim yang dipakai dan bukti di halaman produk · …
+- Asal rekaman produk asli dan izinnya · …
+- Caption serta komentar sematan untuk TikTok, Instagram dan Facebook · …
+
 ## Khusus Petani Dadakan
 
 Ikuti [pola cerita](Petani%20Dadakan/README.md#pola-cerita) dan [contoh PD-01](Petani%20Dadakan/PD-01.md). Hapus bagian ini untuk seri lain.
