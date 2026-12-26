@@ -6,7 +6,7 @@
 
 ## Penilaian ide edukatif
 
-Untuk Cara Kerja Benda dan Cerita Kebun, gunakan [panduan dan rumus](PENILAIAN.md#cara-menilai). Hapus bagian ini untuk Sidang Receh.
+Untuk Cara Kerja Benda dan Cerita Kebun, gunakan [panduan dan rumus](PENILAIAN.md#cara-menilai). Hapus bagian penilaian ini untuk Sidang Receh dan Adab Bareng Piko.
 
 | Penasaran 30% | Kejutan 25% | Kedekatan 20% | Interaksi 15% | Visual murah 10% | Skor akhir / 10 |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -17,11 +17,23 @@ Untuk Cara Kerja Benda dan Cerita Kebun, gunakan [panduan dan rumus](PENILAIAN.m
 
 - [ ] Catat penilaian di [tabel seri](PENILAIAN.md) dan samakan skor serta status di daftar episode.
 
+## Khusus Adab Bareng Piko
+
+Gunakan [panduan seri anak](Adab%20Bareng%20Piko/README.md#panduan-produksi) dan [contoh AP-01](Adab%20Bareng%20Piko/AP-01.md). Hapus bagian ini untuk seri lain.
+
+- Satu kebiasaan yang bisa dilihat atau didengar · …
+- Pertanyaan lisan dan letak jeda tiga detik · …
+- Tindakan tokoh sesudah jeda dan tanggapan temannya · …
+- Latihan bersama pendamping untuk usia 5–7 tahun · …
+- Pertanyaan lanjutan untuk usia 8–10 tahun · …
+
+Ganti bagian komentar dengan latihan di rumah. Hapus kolom akun yang menjawab dan akun per 1.000 tayangan. Catat satu perbaikan tanpa identitas anak.
+
 ## Sebelum menulis
 
 - Pertanyaan pembuka yang bisa dipahami tanpa konteks sebelumnya
 - Fakta kasus dan alasan kedua pihak, atau jawaban singkat beserta batas berlakunya
-- Untuk edukasi, tulis tautan sumber, bagian yang mendukung jawaban dan hal yang perlu dicek pada ilustrasi
+- Untuk penjelasan faktual, tulis tautan sumber, bagian yang mendukung jawaban dan hal yang perlu dicek pada ilustrasi
 
 ## Naskah
 
@@ -42,7 +54,7 @@ Untuk Cara Kerja Benda dan Cerita Kebun, gunakan [panduan dan rumus](PENILAIAN.m
 - Cara menindaklanjuti jawaban penonton · …
 - [ ] Baca lantang dengan pengatur waktu. Sisakan jeda untuk menebak.
 - [ ] Periksa fakta, teks layar, izin aset dan keterbacaan di ponsel.
-- [ ] Pastikan jawaban edukasi muncul di video dan ajakan berkomentar sesuai isi.
+- [ ] Pastikan jawaban edukasi muncul di video dan bentuk interaksi sesuai usia penonton.
 
 ## Setelah tayang
 

@@ -1,27 +1,30 @@
 # Rencana Konten
 
-Tiga seri video pendek interaktif dalam bahasa Indonesia. Mulai dari satu episode per seri, lalu pakai tanggapan penonton untuk memilih episode berikutnya.
+Empat seri video pendek interaktif dalam bahasa Indonesia. Mulai dari satu episode per seri, lalu pakai tanggapan penonton untuk memilih episode berikutnya.
 
 | Seri | Peran penonton | Daftar episode | Naskah tersedia |
 | --- | --- | --- | --- |
 | Sidang Receh | Menjadi hakim dan membela putusannya | [15 perkara](Sidang%20Receh/README.md) | [SR-01 · Ayam gratis](Sidang%20Receh/SR-01.md) |
 | Cara Kerja Benda | Menebak mekanisme sebelum melihat isi benda | [15 pertanyaan](Cara%20Kerja%20Benda/README.md) | [CB-01 · Klik rice cooker](Cara%20Kerja%20Benda/CB-01.md) · [CB-07 · Pompa bensin](Cara%20Kerja%20Benda/CB-07.md) |
 | Cerita Kebun | Menebak asal hasil panen dan berbagi pengalaman | [15 topik kebun, sawah, dan perkebunan](Cerita%20Kebun/README.md) | [CK-01 · Kacang masuk tanah](Cerita%20Kebun/CK-01.md) · [CK-08 · Semangka tanpa biji](Cerita%20Kebun/CK-08.md) |
+| Adab Bareng Piko | Anak usia 5–10 tahun membantu Piko lewat ucapan atau gerakan | [15 cerita adab](Adab%20Bareng%20Piko/README.md) | [AP-01 · Krayon kuning](Adab%20Bareng%20Piko/AP-01.md) · [AP-02 · Menara roboh](Adab%20Bareng%20Piko/AP-02.md) |
 
 ## Seleksi ide edukatif
 
 [Standar dan penilaian 30 ide](PENILAIAN.md) · Target minimal **8,50/10** untuk Cara Kerja Benda dan Cerita Kebun. Nilai rasa penasaran, kejutan, kedekatan, interaksi dan kemudahan visualisasi. Perbaiki atau ganti ide yang belum mencapai target sebelum menjadwalkannya.
 
+Untuk **Adab Bareng Piko**, gunakan [panduan produksi cerita anak](Adab%20Bareng%20Piko/README.md#panduan-produksi). Pastikan anak bisa mengenali masalah, merespons tanpa membaca dan meniru satu tindakan.
+
 ## Usulan empat minggu pertama
 
 Setiap baris bisa diproduksi sekaligus. Urutan tayang fleksibel. Jika penonton memilih topik lain, tukar slotnya dan pertahankan kode episode.
 
-| Minggu | Senin · Sidang Receh | Rabu · Cara Kerja Benda | Sabtu · Cerita Kebun |
-| --- | --- | --- | --- |
-| 1 | SR-01 Ayam gratis | CB-01 Rice cooker | CK-01 Kacang tanah |
-| 2 | SR-02 Kulit ayam | CB-02 Pulpen klik | CK-02 Kentang dan ubi |
-| 3 | SR-03 Menu terserah | CB-07 Pompa bensin | CK-08 Semangka tanpa biji |
-| 4 | SR-04 Bensin motor | CB-05 Ujung meteran | CK-13 Jambu mete |
+| Pekan | Senin · Sidang Receh | Rabu · Cara Kerja Benda | Sabtu · Cerita Kebun | Minggu · Adab Bareng Piko |
+| --- | --- | --- | --- | --- |
+| 1 | SR-01 Ayam gratis | CB-01 Rice cooker | CK-01 Kacang tanah | AP-01 Krayon kuning |
+| 2 | SR-02 Kulit ayam | CB-02 Pulpen klik | CK-02 Kentang dan ubi | AP-02 Menara roboh |
+| 3 | SR-03 Menu terserah | CB-07 Pompa bensin | CK-08 Semangka tanpa biji | AP-03 Giliran bicara |
+| 4 | SR-04 Bensin motor | CB-05 Ujung meteran | CK-13 Jambu mete | AP-04 Antre perosotan |
 
 ## Alur kerja
 
@@ -32,6 +35,8 @@ Setiap baris bisa diproduksi sekaligus. Urutan tayang fleksibel. Jika penonton m
 
 ## Evaluasi setelah 48 jam
 
-Catat tayangan, jumlah akun yang memberikan jawaban relevan, persentase penonton yang menonton sampai akhir jika tersedia, waktu produksi, dan biaya tambahan. Hitung **akun yang menjawab per 1.000 tayangan** dengan membagi jumlah akun unik yang menjawab dengan jumlah tayangan, lalu kalikan 1.000. Kosongkan jika datanya belum ada.
+**Adab Bareng Piko** · Anak merespons langsung saat menonton. Gunakan [evaluasi seri anak](Adab%20Bareng%20Piko/README.md#uji-empat-episode-pertama) tanpa meminta komentar atau data pribadi anak.
+
+**Tiga seri lainnya** · Catat tayangan, jumlah akun yang memberikan jawaban relevan, persentase penonton yang menonton sampai akhir jika tersedia, waktu produksi, dan biaya tambahan. Hitung **akun yang menjawab per 1.000 tayangan** dengan membagi jumlah akun unik yang menjawab dengan jumlah tayangan, lalu kalikan 1.000. Kosongkan jika datanya belum ada.
 
 Bandingkan episode dalam seri yang sama. Jika penonton banyak menjawab tetapi pergi sebelum penjelasan, coba munculkan petunjuk lebih awal. Jika satu pertanyaan muncul berulang kali, jadikan pertanyaan itu calon episode lanjutan. Setelah empat minggu, pilih format yang memancing percakapan dan masih sanggup diproduksi rutin.
