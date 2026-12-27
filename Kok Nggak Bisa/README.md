@@ -9,7 +9,7 @@
 | Baterai HP tidak terisi meski kabel pengisi daya sudah terpasang. | Adaptor pengisi daya rusak. | Sambungan di dalam kabel pengisi daya putus. |
 | Air tidak keluar saat tuas dispenser ditekan. | Kerak menyumbat saluran keluar air. | Pengunci tuas dispenser masih aktif. |
 | Video di TV kamar sering berhenti untuk memuat, padahal paket internet baru ditingkatkan. | Perangkat lain sedang mengunduh berkas besar. | Sinyal Wi-Fi di kamar terlalu lemah karena router terhalang beberapa dinding tebal. |
-| Lagu di HP terus berjalan, tetapi speaker Bluetooth di meja tetap diam. | Opsi audio media untuk speaker itu nonaktif di pengaturan Bluetooth HP. | Kabel yang tertancap di port AUX membuat speaker otomatis memilih masukan kabel. |
+| Ritsleting tas terbuka lagi tepat di belakang kepala ritsleting setiap kali ditarik. | Tas terlalu penuh sehingga kedua sisi ritsleting tertarik ke luar. | Celah kepala ritsleting sudah melebar sehingga gigi di kedua sisi tidak saling mengunci. |
 | Jarum jam dinding berhenti di angka delapan. | Kontak baterai berkerak sehingga arus listrik terputus. | Jarum detik yang bengkok tersangkut pada jarum menit. |
 | Mesin cuci bukaan depan yang baru dipasang bergeser dari tempatnya setiap kali memeras. | Salah satu kaki mesin tidak menapak rata di lantai. | Baut pengaman tabung untuk pengiriman masih terpasang. |
 | Mesin cuci sudah menyelesaikan proses pencucian, tetapi pakaian masih basah kuyup. | Selang pembuangan tertekuk sehingga air sulit keluar. | Selimut menggumpal di satu sisi sehingga mesin membatalkan putaran peras. |
