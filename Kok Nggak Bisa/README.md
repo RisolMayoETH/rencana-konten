@@ -2,23 +2,23 @@
 
 | Masalah | Dugaan pertama | Dugaan kedua |
 | --- | --- | --- |
-| Kipas angin tidak menyala saat tombol daya di remote ditekan. | Baterai remote sudah habis. | Tumpukan buku menutupi penerima inframerah di bagian depan kipas. |
+| Kipas angin biasa berdengung saat tombol kecepatan ditekan, tetapi baling-balingnya tidak berputar. | Poros kipas seret karena pelumasnya mengering. | Kapasitor motor melemah sehingga kipas tidak kuat mulai berputar. |
 | Kursor di laptop tidak bergerak saat mouse nirkabel digeser. | Baterai mouse habis. | Penerima USB mouse masih terpasang di laptop lain. |
-| Printer menyala, tetapi dokumen yang dikirim tidak juga tercetak. | Baki kertas kosong. | Antrean cetak di komputer sedang dijeda. |
+| Printer menyala, tetapi dokumen yang dikirim tidak juga tercetak. | Dokumen terkirim ke printer lain yang namanya mirip. | Antrean cetak di komputer sedang dijeda. |
 | Mesin penyedot debu terdengar menyala, tetapi remah di lantai tidak tersedot. | Wadah debu sudah penuh. | Selembar tisu tersangkut di belokan selang. |
 | Baterai HP tidak terisi meski kabel pengisi daya sudah terpasang. | Adaptor pengisi daya rusak. | Sambungan di dalam kabel pengisi daya putus. |
-| Air tidak keluar saat tuas dispenser ditekan. | Air di galon sudah habis. | Pengunci tuas dispenser masih aktif. |
+| Air tidak keluar saat tuas dispenser ditekan. | Kerak menyumbat saluran keluar air. | Pengunci tuas dispenser masih aktif. |
 | Video di TV kamar sering berhenti untuk memuat, padahal paket internet baru ditingkatkan. | Perangkat lain sedang mengunduh berkas besar. | Sinyal Wi-Fi di kamar terlalu lemah karena router terhalang beberapa dinding tebal. |
-| Lagu di HP terus berjalan, tetapi speaker Bluetooth di meja tetap diam. | Volume speaker terlalu rendah. | Suara dari HP masih diarahkan ke earphone nirkabel di dalam laci. |
-| Jarum jam dinding berhenti di angka delapan. | Baterai jam sudah lemah. | Jarum detik yang bengkok tersangkut pada jarum menit. |
-| Tombol botol parfum bisa ditekan, tetapi tidak ada kabut yang keluar. | Lubang semprot tersumbat. | Pipa kecil di dalam botol terlepas dari pompa. |
-| Mesin cuci sudah menyelesaikan proses pencucian, tetapi pakaian masih basah kuyup. | Mode tanpa peras terpilih. | Selimut menggumpal di satu sisi sehingga mesin membatalkan putaran peras. |
-| Kulkas mengeluarkan bunyi peringatan meski pintunya terlihat tertutup. | Karet pintu sudah tidak rapat. | Gagang panci menonjol dan menahan pintu sedikit terbuka. |
+| Lagu di HP terus berjalan, tetapi speaker Bluetooth di meja tetap diam. | Opsi audio media untuk speaker itu nonaktif di pengaturan Bluetooth HP. | Kabel yang tertancap di port AUX membuat speaker otomatis memilih masukan kabel. |
+| Jarum jam dinding berhenti di angka delapan. | Kontak baterai berkerak sehingga arus listrik terputus. | Jarum detik yang bengkok tersangkut pada jarum menit. |
+| Mesin cuci bukaan depan yang baru dipasang bergeser dari tempatnya setiap kali memeras. | Salah satu kaki mesin tidak menapak rata di lantai. | Baut pengaman tabung untuk pengiriman masih terpasang. |
+| Mesin cuci sudah menyelesaikan proses pencucian, tetapi pakaian masih basah kuyup. | Selang pembuangan tertekuk sehingga air sulit keluar. | Selimut menggumpal di satu sisi sehingga mesin membatalkan putaran peras. |
+| Air menetes dari bagian depan AC di dalam kamar setiap kali AC menyala cukup lama. | Filter udara kotor membuat evaporator membeku, lalu esnya mencair. | Saluran pembuangan tersumbat lendir sehingga air meluap dari bak penampung. |
 | Monitor menampilkan tulisan “Tidak ada sinyal” meski komputer menyala. | Kabel HDMI longgar. | Monitor memilih HDMI 2, sedangkan kabel komputer terpasang di HDMI 1. |
-| Koper terus berbelok ke kiri saat ditarik lurus. | Isi koper menumpuk di sisi kiri. | Benang melilit poros roda kiri sehingga putarannya tersendat. |
-| Laci meja hanya bisa dibuka beberapa sentimeter. | Rel laci macet. | Penggaris panjang di dalam laci miring ke atas dan tersangkut di rangka meja. |
+| Es batu di freezer tetap beku, tetapi minuman di rak bawah kulkas dua pintu malah hangat. | Tumpukan wadah menutupi lubang aliran udara dingin ke ruang bawah. | Kipas penyalur udara dingin di balik panel freezer macet karena terhalang es. |
+| Rice cooker sudah pindah ke mode hangat, tetapi sebagian nasi masih keras. | Takaran air terlalu sedikit untuk jumlah beras yang dimasak. | Butiran beras terselip di bawah panci sehingga dasarnya tidak menempel rata pada pelat pemanas. |
 | Timbangan dapur menunjukkan angka berbeda setiap kali kaleng yang sama ditimbang. | Baterai timbangan hampir habis. | Salah satu kaki timbangan bertumpu pada lipatan alas meja. |
 | Sabun cair tidak keluar meski botolnya masih penuh dan kepala pompa bisa ditekan. | Sisa sabun mengering di ujung cerat. | Selang pengisap di dalam botol tertekuk hingga tertutup. |
-| Label dari printer termal keluar dalam keadaan kosong. | Tingkat kepekatan cetak disetel terlalu rendah. | Gulungan label terpasang terbalik sehingga sisi peka panas membelakangi kepala cetak. |
-| Robot penyedot debu berulang kali gagal mengisi daya setelah kembali ke dudukannya. | Baterai robot sudah tidak bisa menyimpan daya. | Stiker pelindung masih menutupi kontak pengisian pada dudukan baru. |
-| Alarm jam digital berbunyi tepat pukul tujuh malam, padahal disetel untuk pukul tujuh pagi. | Jam utama tertinggal dua belas jam. | Waktu alarm tersimpan sebagai 7 PM, sementara jam utama sudah benar. |
+| Suara siaran TV LED terdengar jelas, tetapi layarnya gelap total. | Mode layar mati yang hanya memutar suara sedang aktif. | Lampu latar layar mati sehingga gambar tidak terlihat. |
+| Angka di meteran air terus bertambah meski semua keran di rumah sudah ditutup. | Ada kebocoran pada pipa air di balik dinding. | Karet katup tangki kloset tidak rapat sehingga air terus merembes ke mangkuk kloset. |
+| Layar HP membuka aplikasi sendiri saat sedang dicas, padahal tidak disentuh. | Tetesan air di layar terbaca sebagai sentuhan. | Gangguan listrik dari adaptor pengisi daya memicu sentuhan palsu pada layar. |
