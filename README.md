@@ -24,6 +24,8 @@ Sidang Receh menukar langkah kedua dan ketiga dengan dua fakta yang membalik duk
 | Petani Dadakan | Melihat kesalahan Dul lebih dulu daripada Dul, dari bibit cabai sampai sambal untuk ibu mertua | [10 episode](Petani%20Dadakan/README.md) | [PD-01 · Cabai layu](Petani%20Dadakan/PD-01.md) · [PD-02 · Pencuri daun](Petani%20Dadakan/PD-02.md) · [PD-03 · Semut](Petani%20Dadakan/PD-03.md) |
 | Adab Bareng Piko | Anak usia 5–10 tahun membantu Piko lewat ucapan atau gerakan | [15 cerita adab](Adab%20Bareng%20Piko/README.md) | [AP-01 · Krayon kuning](Adab%20Bareng%20Piko/AP-01.md) · [AP-02 · Menara roboh](Adab%20Bareng%20Piko/AP-02.md) |
 
+**Seri dalam perencanaan** · [Kok Nggak Bisa? — 20 masalah dan dua dugaan per kasus](Kok%20Nggak%20Bisa/README.md) · Visual tanpa makhluk hidup.
+
 [Arsip Cerita Kebun](Cerita%20Kebun/README.md) · 15 ide dan dua naskah untuk video selingan.
 
 ## Seleksi ide edukatif
