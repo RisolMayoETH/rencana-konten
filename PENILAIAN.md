@@ -1,6 +1,6 @@
 # Standar pemilihan ide edukatif
 
-[Kembali ke rencana konten](README.md) · [Cara Kerja Benda](#cara-kerja-benda) · [Petani Dadakan](#petani-dadakan) · [Arsip Cerita Kebun](#cerita-kebun)
+[Kembali ke rencana konten](README.md) · [Cara Kerja Benda](#cara-kerja-benda) · [Petani Dadakan](#petani-dadakan) · [Kok Nggak Bisa](#kok-nggak-bisa) · [Arsip Cerita Kebun](#cerita-kebun)
 
 Nilai ide sebelum menulis naskah. Skor ini adalah perkiraan editorial berdasarkan pembuka, cara memperlihatkan jawaban dan ajakan untuk menebak. Setelah tayang, gunakan data penonton untuk mengevaluasi perkiraan itu. Sidang Receh memakai format cerita dan voting tersendiri.
 
@@ -93,6 +93,33 @@ Dari 30 ide awal Cara Kerja Benda dan Cerita Kebun sebelum pergantian seri, **28
 | PD-08 | 9 | 9 | 10 | 9 | 8 | **9,10** | Dul menyelotip bunga yang gugur, padahal bakal buahnya masih ada. Bidikan dekat membedakan bakal buah yang bertahan dari bunga yang lepas seluruhnya. |
 | PD-09 | 9 | 9 | 9 | 9 | 8 | **8,90** | Letak bercak mengarahkan pemeriksaan. Segelas susu menjadi pengecoh, dan catatan penyiraman mengungkap masalah yang bisa diperbaiki. |
 | PD-10 | 9 | 9 | 9 | 10 | 9 | **9,15** | Janji ke ibu mertua ditepati dengan satu cabai di cobek besar. Pertanyaan soal tomat menjadi punchline penutup. |
+
+## Kok Nggak Bisa
+
+[Daftar episode dan kartu cerita](Kok%20Nggak%20Bisa/README.md)
+
+| Kode | Penasaran | Kejutan | Kedekatan | Interaksi | Visual | Skor | Catatan editorial |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| KN-01 | 10 | 10 | 8 | 9 | 9 | **9,35** | Mesin yang berjalan sendiri langsung memancing tanya. Kedua dugaan umum gugur sebelum bautnya terlihat. |
+| KN-02 | 10 | 9 | 8 | 9 | 10 | **9,20** | Satu senter membuka jawabannya. Cocok dengan momen lampu dimatikan. |
+| KN-03 | 9 | 10 | 10 | 9 | 9 | **9,45** | Pelakunya sebutir beras. Penonton bisa langsung memeriksa rice cooker di dapurnya. |
+| KN-04 | 9 | 9 | 9 | 9 | 10 | **9,10** | **Direvisi.** Jawabannya pindah dari colokan USB ke meja kaca, jadi seluruh penyebabnya terlihat di gambar. |
+| KN-05 | 9 | 9 | 9 | 9 | 9 | **9,00** | Satu kulkas punya dua cuaca. Aliran dingin yang terputus mudah dianimasikan. |
+| KN-06 | 10 | 9 | 8 | 9 | 10 | **9,20** | **Penyebab diganti.** Baterai lemah menjelaskan kenapa jarumnya berhenti saat menanjak, bukan di sembarang angka. |
+| KN-07 | 9 | 9 | 9 | 9 | 9 | **9,00** | **Penyebab diganti.** Botol yang makin kempis memberi petunjuk yang bergerak di layar. |
+| KN-08 | 9 | 9 | 9 | 10 | 9 | **9,15** | Rasa takut membongkar tembok berakhir di selembar karet. Uji pewarna bisa langsung ditiru. |
+| KN-09 | 9 | 8 | 9 | 8 | 10 | **8,70** | Kontras antara suara gagah dan remah yang diam langsung lucu. Selang tembus pandang menjelaskan semuanya. |
+| KN-10 | 9 | 8 | 10 | 9 | 9 | **8,95** | **Visual diganti.** Sumbatannya digambar sebagai debu basah supaya sesuai dengan aturan tanpa makhluk hidup. |
+| KN-11 | 9 | 9 | 10 | 9 | 9 | **9,20** | **Direvisi.** Adaptor dan kabel jadi pengecoh. Pelakunya sekarang bisa dilihat di dalam lubang pengisi daya. |
+| KN-12 | 8 | 8 | 10 | 10 | 9 | **8,80** | Hampir semua orang pernah menyalahkan paket internetnya. Gelombang yang melemah di tiap tembok mudah dibaca. |
+| KN-13 | 9 | 9 | 9 | 9 | 8 | **8,90** | **Direvisi.** Antrean cetak diganti lubang tinta yang kering, jadi masalah dan jawabannya sama-sama terlihat. |
+| KN-14 | 9 | 9 | 9 | 9 | 8 | **8,90** | Kipasnya terdengar hidup tetapi tidak bergerak. Dorongan awal yang hilang bisa digambar sebagai medan yang berputar. |
+| KN-15 | 8 | 9 | 10 | 8 | 9 | **8,75** | Selang yang terjepit dipilih sebagai jawaban supaya tidak mengulang selimut menggumpal di CB-82. |
+| KN-16 | 10 | 9 | 9 | 9 | 9 | **9,30** | Taruhannya langsung jelas karena pesannya terkirim ke grup kantor. |
+| KN-17 | 9 | 9 | 7 | 9 | 9 | **8,60** | **Direvisi.** Menu HDMI diganti dua lubang di belakang PC, sehingga penonton bisa mencari kesalahannya sendiri. |
+| KN-18 | 9 | 8 | 8 | 9 | 10 | **8,65** | Angka yang berubah mudah diikuti. Beri jarak dari CB-42 karena idenya berdekatan. |
+| KN-19 | 8 | 9 | 9 | 8 | 9 | **8,55** | Kejutannya, dispenser itu sengaja menolak. Ini skor terendah, jadi tayangkan setelah seri punya penonton. |
+| KN-20 | 9 | 9 | 9 | 9 | 9 | **9,00** | Adegan pembukanya sudah menjadi teka-teki. Celah yang melebar terlihat jelas dari dekat. |
 
 ## Cerita Kebun
 
